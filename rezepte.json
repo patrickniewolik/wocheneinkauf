@@ -1,5 +1,5 @@
 {
- "stand": "22.11.2026",
+ "stand": "29.11.2026",
  "kategorien": {
   "Paprika": "Gemüse & Obst",
   "Tomaten": "Gemüse & Obst",
@@ -82,7 +82,8 @@
   "Milch": "Kühlregal",
   "Chili": "Gemüse & Obst",
   "Wildreis": "Vorrat",
-  "Kichererbsen": "Vorrat"
+  "Kichererbsen": "Vorrat",
+  "Kohlrabi": "Gemüse & Obst"
  },
  "rezepte": [
   {
@@ -1994,6 +1995,96 @@
     "https://www.lecker.de/spitzkohlpfanne-mit-kichererbsen-15921.html"
    ],
    "plan": "KW 48"
+  },
+  {
+   "id": "knusprige-kohlrabischnitzel",
+   "title": "Knusprige Kohlrabischnitzel mit Asia-Gurkensalat",
+   "time": "25 Min",
+   "portions": "2 Portionen",
+   "ingredients": [
+    [
+     "1 EL",
+     "Sesam",
+     "Sesam"
+    ],
+    [
+     "½",
+     "rote Chilischote",
+     "Chili"
+    ],
+    [
+     "½",
+     "Knoblauchzehe",
+     null
+    ],
+    [
+     "¼",
+     "Limette (Saft; der Rest kommt am Donnerstag ins Curry)",
+     "Limette"
+    ],
+    [
+     "½ EL",
+     "Sojasoße",
+     null
+    ],
+    [
+     "3 EL",
+     "Öl",
+     null
+    ],
+    [
+     "",
+     "Salz, Pfeffer",
+     null
+    ],
+    [
+     "½ EL",
+     "brauner Zucker (oder normaler)",
+     null
+    ],
+    [
+     "½",
+     "Salatgurke",
+     "Gurke"
+    ],
+    [
+     "1 großer",
+     "Kohlrabi (Original: 2 für 4)",
+     "Kohlrabi"
+    ],
+    [
+     "1",
+     "Ei",
+     "Eier"
+    ],
+    [
+     "1½ EL",
+     "Schlagsahne",
+     "Sahne"
+    ],
+    [
+     "50 g",
+     "Panko",
+     "Panko"
+    ],
+    [
+     "ca. 2 EL",
+     "Mehl zum Wenden",
+     null
+    ]
+   ],
+   "steps": [
+    "Sesam in einer trockenen Pfanne goldbraun rösten. Chili entkernen und fein hacken, Knoblauch hacken. Beides mit Limettensaft, Sojasoße, 1 EL Öl, Salz, Pfeffer und Zucker zu einem Dressing verrühren.",
+    "Gurke längs in dünne Streifen hobeln und mit dem Dressing und der Hälfte des Sesams mischen.",
+    "Kohlrabi schälen, in dünne Scheiben schneiden und etwa 5 Minuten in Salzwasser vorgaren. Gut abtropfen lassen.",
+    "Ei mit Sahne, Salz und Pfeffer verquirlen. Die Scheiben erst in Mehl, dann in der Eimischung und zuletzt in Panko wenden.",
+    "2 EL Öl in einer Pfanne erhitzen und die Schnitzel in zwei Runden je Seite etwa 3 Minuten goldbraun braten, kurz auf Küchenpapier abtropfen lassen. Mit dem Gurkensalat anrichten und mit dem restlichen Sesam bestreuen."
+   ],
+   "src": [
+    "lecker.de (Portionen auf der Seite nicht angegeben; nach kcal für 4 gerechnet, hier halbiert)",
+    "https://www.lecker.de/knusprige-kohlrabischnitzel-mit-asia-gurkensalat-128868.html"
+   ],
+   "plan": "KW 49"
   }
  ]
 }
