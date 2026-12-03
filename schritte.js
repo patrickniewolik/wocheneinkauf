@@ -4,6 +4,8 @@
    und die übliche const DAYS mit id, title, color, portions, ingredients, steps.
    Hängt an jede Rezeptkarte (article.day) einen ▶-Button. Der öffnet eine Vollbildansicht:
    erst die Zutaten, dann immer nur einen Schritt mit Zurück/Weiter (Tippen, Wischen, Pfeiltasten).
+   Zu jedem Schritt stehen die passenden Zutaten mit Menge darunter (automatisch über die Namen gefunden;
+   wer es genau will, gibt in DAYS optional stepIngredients: [[[Menge, Name], …], …] pro Schritt an).
    Bildschirm bleibt an (Wake Lock), Minutenangaben bekommen einen Timer, der Fortschritt bleibt pro Gerät gespeichert. */
 (() => {
   let days;
@@ -45,6 +47,11 @@ body.sm-open { overflow: hidden; }
 .sm-ing li { padding: 8px 0; border-bottom: 1px solid var(--line); display: flex; gap: 10px; }
 .sm-ing .q { font-family: var(--font-mono); font-size: 0.92rem; min-width: 7.5em; color: var(--muted); padding-top: 1px; }
 .sm-hint { color: var(--muted); font-size: 0.9rem; margin: 0 0 12px; }
+.sm-need { margin-top: 20px; padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--acc, var(--basil)); border-radius: 12px; max-width: 34rem; }
+.sm-need h4 { margin: 0 0 6px; }
+.sm-need ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; font-size: 1.05rem; }
+.sm-need li { display: flex; gap: 10px; }
+.sm-need .q { font-family: var(--font-mono); font-size: 0.92rem; min-width: 6.5em; color: var(--acc, var(--basil)); font-weight: 600; padding-top: 1px; }
 .sm-timers { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
 .sm-timer { padding: 8px 14px; font-weight: 600; font-variant-numeric: tabular-nums; }
 .sm-timer.run { background: var(--acc, var(--basil)); color: var(--acc-ink, #fff); border-color: transparent; }
@@ -93,6 +100,19 @@ body.sm-open { overflow: hidden; }
     });
     return { html, found };
   }
+  // Zutaten, die in einem Schritt vorkommen, samt Menge (damit man nicht zurückblättern muss)
+  const SKIP = new Set("frisch frische frischer gerieben geriebener mittelgroße mittelgroßer große großer kleine kleiner rote roter rotes grüne grüner gelbe gelber weiße weißer italienische passierte natur extra rest reste vorrat gehackt gehackte getrocknet getrocknete tiefgekühlt tiefgekühlte scheiben dose dosen packung beutel stück stiele zweige etwas optional nach belieben geschmack oder und aus von für zum zur dazu wasser form braten wenden garnieren servieren".split(" "));
+  const strip = w => { w = w.toLowerCase(); for (const suf of ["en", "n", "e", "s"]) if (w.endsWith(suf) && w.length - suf.length >= 4) return w.slice(0, -suf.length); return w; };
+  function needs(d, text) {
+    const t = text.replace(/<[^>]+>/g, " ").toLowerCase();
+    const all = t.split(/[^\p{L}]+/u), tw = all.filter(w => w.length >= 5 && !SKIP.has(w));
+    return d.ingredients.filter(([q, n]) => {
+      if (!q) return false;
+      const words = String(n).replace(/\([^)]*\)/g, " ").replace(/<[^>]+>/g, " ").split(/[^\p{L}]+/u).filter(w => w.length >= 2 && !SKIP.has(w.toLowerCase()));
+      // auch Teilwörter: „Bohnen“ findet „Kidneybohnen“, „Brühe“ findet „Gemüsebrühe“
+      return words.some(w => { const st = strip(w), lw = w.toLowerCase(); if (lw.length < 4) return lw !== "je" && all.includes(lw); return (st.length >= 4 && t.includes(st)) || tw.some(x => lw.length > x.length && lw.includes(x)); });
+    });
+  }
   const fmt = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
   function timerBtn(mins) {
     const key = `${cur.id}-${idx}-${mins}`;
@@ -140,7 +160,9 @@ body.sm-open { overflow: hidden; }
     } else {
       $(".sm-count").textContent = `Schritt ${idx} von ${n}`;
       const { html, found } = decorate(d.steps[idx - 1]);
-      stage.innerHTML = `<p class="sm-text">${html}</p>`;
+      const need = Array.isArray(d.stepIngredients) && Array.isArray(d.stepIngredients[idx - 1])
+        ? d.stepIngredients[idx - 1] : needs(d, d.steps[idx - 1]);
+      stage.innerHTML = `<p class="sm-text">${html}</p>` + (need.length ? `<div class="sm-need"><h4>Dafür brauchst du</h4><ul>${need.map(([q, n]) => `<li><span class="q">${esc(q || "")}</span><span>${n}</span></li>`).join("")}</ul></div>` : "");
       stage.style.justifyContent = "center";
       if (found.length) { const w = document.createElement("div"); w.className = "sm-timers"; found.forEach(m => w.appendChild(timerBtn(m))); stage.appendChild(w); }
     }
