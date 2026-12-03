@@ -14,6 +14,8 @@
   const load = () => { try { return JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { return {}; } };
   const store = (k, v) => { try { const s = load(); if (v == null) delete s[k]; else s[k] = v; localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} };
 
+  // Falls die Seite mit geladenem schritte.js gerendert wurde: alte Reste entfernen
+  document.querySelectorAll("#schritte-css, body > .sm, .step-play").forEach(n => n.remove());
   const css = document.createElement("style");
   css.id = "schritte-css";
   css.textContent = `
