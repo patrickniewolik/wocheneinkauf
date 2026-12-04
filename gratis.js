@@ -45,6 +45,11 @@
 #gratis .g-act label { display: inline-flex; gap: 6px; align-items: center; color: var(--muted); cursor: pointer; }
 #gratis .g-new { display: inline-block; margin-left: 6px; vertical-align: 2px; font-size: 0.62rem; letter-spacing: 0.14em; text-transform: uppercase;
   background: var(--new, #111); color: var(--new-ink, #fff); padding: 2px 6px; border-radius: 2px; font-weight: 600; }
+#gratis .g-w { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 6px; font-size: 0.84rem; color: var(--muted); }
+#gratis .g-w a { color: var(--ink); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 1px 9px; }
+#gratis .g-w a.mine { border-color: var(--gold, var(--basil)); color: var(--gold, var(--basil)); font-weight: 600; }
+#gratis .g-w a.mine::before { content: "★ "; }
+#gratis .g-w small { flex-basis: 100%; font-size: 0.76rem; }
 #gratis .g-src { color: var(--muted); font-size: 0.8rem; margin-top: 12px; }
 #gratis .g-src a { color: inherit; }
 nav.jump a .g-badge { display: inline-block; min-width: 1.4em; margin-left: 4px; padding: 0 5px; border-radius: 999px; background: var(--new, #111); color: var(--new-ink, #fff); font-size: 0.7rem; letter-spacing: 0; text-align: center; }
@@ -60,6 +65,8 @@ nav.jump a .g-badge { display: inline-block; min-width: 1.4em; margin-left: 4px;
     document.getElementById("gratis")?.remove();
     const start = data.start || "";
     const done = load();
+    const MINE = (data.meine_laeden || ["Lidl", "REWE", "Aldi"]).map(x => x.toLowerCase());
+    const mine = l => MINE.some(m => String(l).toLowerCase().startsWith(m)) ? 1 : 0;
     const items = (data.aktionen || []).filter(a => !a.bis || diff(a.bis) >= 0);
     const isNew = a => a.gefunden && a.gefunden > start && diff(a.gefunden) >= -3;
     const newCount = items.filter(a => isNew(a) && !done[a.id]).length;
@@ -74,9 +81,13 @@ nav.jump a .g-badge { display: inline-block; min-width: 1.4em; margin-left: 4px;
     };
     const li = a => {
       const meta = [a.art, a.wo, a.erstattung && "Erstattung " + a.erstattung, a.hinweis].filter(Boolean).map(esc).join(" · ");
+      const shops = (a.laeden || []).slice().sort((x, y) => mine(y) - mine(x));
+      const where = shops.length
+        ? `<span class="g-w">Gibt's bei: ${shops.map(l => `<a class="${mine(l) ? "mine" : ""}" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(l)}" target="_blank" rel="noopener">${esc(l)}</a>`).join("")}${a.laeden_info ? `<small>${esc(a.laeden_info)}</small>` : ""}</span>`
+        : (a.laeden_info ? `<span class="g-w"><small>${esc(a.laeden_info)}</small></span>` : "");
       return `<li data-id="${esc(a.id)}"${done[a.id] ? ' class="done"' : ""}>
         <span class="g-t">${esc(a.titel)}${isNew(a) ? '<span class="g-new">Neu</span>' : ""}</span>${due(a)}
-        <span class="g-m">${meta}</span>
+        <span class="g-m">${meta}</span>${where}
         <span class="g-act"><a href="${esc(a.link)}" target="_blank" rel="noopener">Zur Aktion ↗</a>
         <label><input type="checkbox"${done[a.id] ? " checked" : ""}> erledigt</label></span></li>`;
     };
@@ -98,7 +109,7 @@ nav.jump a .g-badge { display: inline-block; min-width: 1.4em; margin-left: 4px;
     sec.id = "gratis";
     sec.setAttribute("aria-labelledby", "gratis-h");
     sec.innerHTML = `<div class="g-head"><h2 id="gratis-h">Gratis testen</h2><span class="g-stand">${standTxt}</span></div>
-      <p class="g-intro">Kaufen, Kassenbon hochladen, Geld zurück. Aktionen aus allen Läden, nur Vegetarisches. Die dringendsten stehen oben; „erledigt“ merkt sich dieses Gerät.</p>
+      <p class="g-intro">Kaufen, Kassenbon hochladen, Geld zurück. Aktionen aus allen Läden, nur Vegetarisches. Die dringendsten stehen oben. ★ = deine Läden; ein Tipp auf einen Laden zeigt die nächste Filiale in Google Maps. „Erledigt“ merkt sich dieses Gerät.</p>
       ${blocks || "<p>Gerade keine laufenden Aktionen.</p>"}
       <p class="g-src">Quellen: ${src}. Bedingungen immer auf der Aktionsseite prüfen.</p>`;
 
