@@ -1,5 +1,5 @@
 {
- "stand": "29.11.2026",
+ "stand": "6.12.2026",
  "kategorien": {
   "Paprika": "Gemüse & Obst",
   "Tomaten": "Gemüse & Obst",
@@ -83,7 +83,9 @@
   "Chili": "Gemüse & Obst",
   "Wildreis": "Vorrat",
   "Kichererbsen": "Vorrat",
-  "Kohlrabi": "Gemüse & Obst"
+  "Kohlrabi": "Gemüse & Obst",
+  "Erbsen (TK)": "Vorrat",
+  "Tortelloni": "Kühlregal"
  },
  "rezepte": [
   {
@@ -2085,6 +2087,82 @@
     "https://www.lecker.de/knusprige-kohlrabischnitzel-mit-asia-gurkensalat-128868.html"
    ],
    "plan": "KW 49"
+  },
+  {
+   "id": "champignon-gulasch-mit-tortelloni",
+   "title": "Champignon-Gulasch mit Tortelloni",
+   "time": "30 Min",
+   "portions": "2 Portionen",
+   "plan": "KW 50",
+   "ingredients": [
+    [
+     "½",
+     "Zwiebel",
+     null
+    ],
+    [
+     "400 g",
+     "braune Champignons",
+     "Pilze"
+    ],
+    [
+     "1 EL",
+     "Öl",
+     null
+    ],
+    [
+     "½ EL",
+     "Butter",
+     "Butter"
+    ],
+    [
+     "10 g",
+     "Mehl",
+     null
+    ],
+    [
+     "175 ml",
+     "Gemüsebrühe",
+     null
+    ],
+    [
+     "100 g",
+     "Schlagsahne",
+     "Sahne"
+    ],
+    [
+     "40 g",
+     "Bergkäse",
+     "Hartkäse"
+    ],
+    [
+     "100 g",
+     "Erbsen, tiefgekühlt",
+     "Erbsen (TK)"
+    ],
+    [
+     "250 g",
+     "Spinat-Ricotta-Tortelloni",
+     "Tortelloni"
+    ],
+    [
+     "",
+     "Salz, Pfeffer",
+     null
+    ]
+   ],
+   "steps": [
+    "Zwiebel würfeln, Champignons putzen und halbieren.",
+    "Champignons in 1 EL Öl etwa 5 Minuten kräftig anbraten, Zwiebel kurz mitdünsten, würzen.",
+    "½ EL Butter dazugeben, 10 g Mehl darüberstäuben und anschwitzen.",
+    "Mit 175 ml Brühe und 100 g Sahne ablöschen und 1 Minute köcheln.",
+    "Geriebenen Bergkäse und Erbsen einrühren, aufkochen, abschmecken.",
+    "Tortelloni garen und unter das Gulasch heben."
+   ],
+   "src": [
+    "LECKER (für 4, hier halbiert)",
+    "https://www.lecker.de/champignon-gulasch-mit-tortelloni-128724.html"
+   ]
   }
  ]
 }
