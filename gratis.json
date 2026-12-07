@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T07:46:00+01:00",
+ "stand": "2026-12-07T07:46:00+01:00",
  "start": "2026-12-04",
  "quellen": [
   {
@@ -318,74 +318,6 @@
    "laeden_info": "online bestellen"
   },
   {
-   "id": "rewe-test-mccain-max-crunch",
-   "titel": "McCain Max Crunch",
-   "kategorie": "Produkttest",
-   "art": "Produkttest (Bewerbung)",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-06",
-   "erstattung": "",
-   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
-   "link": "https://www.dealdoktor.de/goto/deal/548628/",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "REWE"
-   ],
-   "laeden_info": "laut Aktion"
-  },
-  {
-   "id": "rewe-test-ja-schokomuesli",
-   "titel": "ja! Schokomüsli mit weniger Zucker",
-   "kategorie": "Produkttest",
-   "art": "Produkttest (Bewerbung)",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-06",
-   "erstattung": "",
-   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
-   "link": "https://www.dealdoktor.de/goto/deal/548628/",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "REWE"
-   ],
-   "laeden_info": "laut Aktion"
-  },
-  {
-   "id": "rewe-test-saatenbroetchen",
-   "titel": "REWE frei von Saatenbrötchen",
-   "kategorie": "Produkttest",
-   "art": "Produkttest (Bewerbung)",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-06",
-   "erstattung": "",
-   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
-   "link": "https://www.dealdoktor.de/goto/deal/548628/",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "REWE"
-   ],
-   "laeden_info": "laut Aktion"
-  },
-  {
-   "id": "rewe-test-ja-kefir",
-   "titel": "ja! Kefir",
-   "kategorie": "Produkttest",
-   "art": "Produkttest (Bewerbung)",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-06",
-   "erstattung": "",
-   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
-   "link": "https://www.dealdoktor.de/goto/deal/548628/",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "REWE"
-   ],
-   "laeden_info": "laut Aktion"
-  },
-  {
    "id": "rewe-test-ja-eistee",
    "titel": "ja! Eistee Zitrone 1,5 l",
    "kategorie": "Produkttest",
@@ -401,26 +333,6 @@
     "REWE"
    ],
    "laeden_info": "laut Aktion"
-  },
-  {
-   "id": "nivea-q10",
-   "titel": "Nivea Q10 Gesichtspflege",
-   "kategorie": "Drogerie & Haushalt",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-06",
-   "erstattung": "bis 10 €",
-   "hinweis": "",
-   "link": "https://www.dealdoktor.de/user-deals/nivea-q10-gesichtspflege-gratis-testen-bis-zu-10e-cashback-sichern/",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "dm",
-    "Rossmann",
-    "REWE",
-    "Kaufland"
-   ],
-   "laeden_info": "üblich im Sortiment"
   },
   {
    "id": "dove-body-mind",
