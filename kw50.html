@@ -276,6 +276,7 @@ details.recipe summary:focus-visible { outline: 2px solid var(--basil); outline-
 .hide-done[aria-pressed="true"] { background: var(--basil); color: #ffffff; }
 .hide-done:focus-visible { outline: 2px solid var(--basil); outline-offset: 2px; }
 .hiding-done .item.is-done { display: none; }
+.dropped-note { font-size: 0.85rem; color: var(--muted); margin: 2px 0 0; }
 .hiding-done .items:not(:has(.item:not(.is-done))) { display: none; }
 .hiding-done .group-label:has(+ .items:not(:has(.item:not(.is-done)))) { display: none; }
 
@@ -1364,18 +1365,40 @@ try { checked = new Set(JSON.parse(localStorage.getItem(KEY) || "[]")); } catch 
 function save() { try { localStorage.setItem(KEY, JSON.stringify([...checked])); } catch (e) {} }
 const eur = n => n.toFixed(2).replace(".", ",");
 
+/* Fällt ein Gericht aus oder ist es auf nächste Woche verschoben, fallen seine Zutaten aus der Liste.
+   Welche Gerichte ein Artikel braucht, steht in i.days (z. B. ["Mo"]) oder wird aus i.for gelesen
+   („Mo (250 g), Fr“). Artikel ohne Tag (Obst, Naschen, Frühstück) bleiben immer stehen,
+   ebenso Artikel, die noch ein anderes, nicht ausgefallenes Gericht braucht. */
+const OFF = ["ausgefallen", "verschoben"];
+function cardKey(abbr) {
+  const d = DAYS.find(d => new RegExp("(^|[^A-Za-zÄÖÜäöüß])" + abbr + "($|[^A-Za-zÄÖÜäöüß])").test(d.day));
+  return d ? d.day.slice(0, 2) : null;
+}
+function itemDays(i) {
+  const raw = i.days || [...String(i.for || "").matchAll(/(?:^|[\s(,+\/–-])(Mo|Di|Mi|Do|Fr|Sa|So)(?=$|[\s(),.+\/:–-])/g)].map(m => m[1]);
+  return [...new Set(raw.map(cardKey).filter(Boolean))];
+}
+function isDropped(i) {
+  const st = (typeof cook !== "undefined" && cook.status) || {};
+  const ds = itemDays(i);
+  return ds.length > 0 && ds.every(k => OFF.includes(st[k]));
+}
+const activeItems = () => ITEMS.filter(i => !isDropped(i));
+let droppedSig = "";
+
 function renderList(store) {
   const host = document.getElementById("list-" + store);
+  const dropped = ITEMS.filter(i => i.store === store && isDropped(i));
   // Laufweg durch den Markt: Gruppen in dieser Reihenfolge, unbekannte Gruppen hinten
   const ROUTE = ["Backstation", "Obst & Gemüse", "Brot & Aufstriche", "Konserven, Nudeln & Gewürze", "Süßes & Knabbereien", "Getränke", "Drogerie & Haushalt", "Kühlregal", "Tiefkühl"];
   const rank = g => { const r = ROUTE.indexOf(g); return r < 0 ? ROUTE.length : r; };
-  const groups = [...new Set(ITEMS.filter(i => i.store === store).map(i => i.group))].sort((a, b) => rank(a) - rank(b));
+  const groups = [...new Set(activeItems().filter(i => i.store === store).map(i => i.group))].sort((a, b) => rank(a) - rank(b));
   host.innerHTML = "";
   host.style.display = "flex"; host.style.flexDirection = "column"; host.style.gap = "8px";
   groups.forEach(g => {
     const label = document.createElement("p"); label.className = "eyebrow group-label"; label.textContent = `${groups.indexOf(g) + 1} · ${g}`;
     const ul = document.createElement("ul"); ul.className = "items";
-    ITEMS.filter(i => i.store === store && i.group === g).forEach(i => {
+    activeItems().filter(i => i.store === store && i.group === g).forEach(i => {
       const li = document.createElement("li"); li.className = "item" + (checked.has(i.id) ? " is-done" : "");
       const chips = [];
       if (i.stamm) chips.push(`<span class="chip fav">Kauft ihr oft</span>`);
@@ -1400,17 +1423,24 @@ function renderList(store) {
     });
     host.appendChild(label); host.appendChild(ul);
   });
+  if (dropped.length) {
+    const p = document.createElement("p"); p.className = "dropped-note";
+    p.textContent = "Ausgeblendet, weil das Gericht ausfällt oder verschoben ist: " + dropped.map(i => i.name).join(", ");
+    host.appendChild(p);
+  }
 }
 function totals() {
-  const sum = s => ITEMS.filter(i => i.store === s).reduce((a, i) => a + i.price, 0);
-  const open = s => ITEMS.filter(i => i.store === s && !checked.has(i.id)).reduce((a, i) => a + i.price, 0);
+  const sum = s => activeItems().filter(i => i.store === s).reduce((a, i) => a + i.price, 0);
+  const open = s => activeItems().filter(i => i.store === s && !checked.has(i.id)).reduce((a, i) => a + i.price, 0);
   const all = sum("lidl") + sum("rewe");
   document.getElementById("sum-lidl").textContent = eur(sum("lidl"));
   document.getElementById("sum-rewe").textContent = eur(sum("rewe"));
   document.getElementById("sum-all").textContent = eur(all);
   /* Preis pro Portion nur aus den Zutaten dieser Woche: ohne Stammartikel (stamm) und ohne Vorrat für später (later) */
-  const meals = ITEMS.filter(i => !i.stamm && !i.later).reduce((a, i) => a + i.price, 0);
-  document.getElementById("per-portion").textContent = eur(meals / PORTIONS);
+  const meals = activeItems().filter(i => !i.stamm && !i.later).reduce((a, i) => a + i.price, 0);
+  const st = (typeof cook !== "undefined" && cook.status) || {};
+  const off = DAYS.filter(d => OFF.includes(st[d.day.slice(0, 2)])).reduce((a, d) => a + (parseInt(d.portions, 10) || 0), 0);
+  document.getElementById("per-portion").textContent = eur(meals / Math.max(1, PORTIONS - off));
   document.getElementById("sum-open").textContent = eur(open("lidl") + open("rewe"));
   document.getElementById("open-lidl").textContent = eur(open("lidl")) + " €";
   document.getElementById("open-rewe").textContent = eur(open("rewe")) + " €";
@@ -1465,6 +1495,8 @@ function applyStatus() {
     const tile = document.querySelector(`#strip a[href="#${d.id}"]`);
     if (tile) { if (s) tile.dataset.st = s; else delete tile.dataset.st; }
   });
+  const sig = ITEMS.filter(isDropped).map(i => i.id).join(",");
+  if (sig !== droppedSig) { droppedSig = sig; renderList("lidl"); renderList("rewe"); totals(); doneCount(); }
 }
 function syncMsg(ok, writing) {
   const text = ok
