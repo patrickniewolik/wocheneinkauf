@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07T07:46:00+01:00",
+ "stand": "2026-12-08T07:50:00+01:00",
  "start": "2026-12-04",
  "quellen": [
   {
@@ -468,6 +468,95 @@
     "Rossmann",
     "REWE",
     "Kaufland"
+   ],
+   "laeden_info": "üblich im Sortiment"
+  },
+  {
+   "id": "rewe-test-schwartau-the-jam",
+   "titel": "Schwartau The Jam Konfitüre",
+   "kategorie": "Produkttest",
+   "art": "Produkttest (Bewerbung)",
+   "wo": "",
+   "ab": "",
+   "bis": "2026-12-13",
+   "erstattung": "",
+   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
+   "link": "https://www.dealdoktor.de/goto/deal/548628/",
+   "gefunden": "2026-12-08",
+   "laeden": [
+    "REWE"
+   ],
+   "laeden_info": "laut Aktion"
+  },
+  {
+   "id": "rewe-test-bio-vanillepaste",
+   "titel": "REWE Bio Vanillepaste",
+   "kategorie": "Produkttest",
+   "art": "Produkttest (Bewerbung)",
+   "wo": "",
+   "ab": "",
+   "bis": "2026-12-13",
+   "erstattung": "",
+   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
+   "link": "https://www.dealdoktor.de/goto/deal/548628/",
+   "gefunden": "2026-12-08",
+   "laeden": [
+    "REWE"
+   ],
+   "laeden_info": "laut Aktion"
+  },
+  {
+   "id": "rewe-test-ja-griessbrei-milchreis",
+   "titel": "ja! Grießbrei und Milchreis",
+   "kategorie": "Produkttest",
+   "art": "Produkttest (Bewerbung)",
+   "wo": "",
+   "ab": "",
+   "bis": "2026-12-13",
+   "erstattung": "",
+   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
+   "link": "https://www.dealdoktor.de/goto/deal/548628/",
+   "gefunden": "2026-12-08",
+   "laeden": [
+    "REWE"
+   ],
+   "laeden_info": "laut Aktion"
+  },
+  {
+   "id": "rewe-test-ja-schokobrezeln",
+   "titel": "ja! Schokobrezeln",
+   "kategorie": "Produkttest",
+   "art": "Produkttest (Bewerbung)",
+   "wo": "",
+   "ab": "2026-12-11",
+   "bis": "",
+   "erstattung": "",
+   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
+   "link": "https://www.dealdoktor.de/goto/deal/548628/",
+   "gefunden": "2026-12-08",
+   "laeden": [
+    "REWE"
+   ],
+   "laeden_info": "laut Aktion"
+  },
+  {
+   "id": "coca-cola-zero-2027",
+   "titel": "Coca-Cola Zero, light, Fanta/Sprite Zero, mezzo mix zero, Fuze Tea ohne Zucker",
+   "kategorie": "Lebensmittel",
+   "art": "Geld zurück",
+   "wo": "",
+   "ab": "2027-01-01",
+   "bis": "2027-02-14",
+   "erstattung": "voller Preis bei Einzelflasche/-dose, Multipack bis 2 €",
+   "hinweis": "1.500 pro Tag, max. 2× pro Person (verschiedene Sorten)",
+   "link": "https://www.dealdoktor.de/user-deals/coca-cola-zero-promotion-2027-bis-zu-100-cashback-auf-zuckerfreie-getraenke/",
+   "gefunden": "2026-12-08",
+   "laeden": [
+    "Lidl",
+    "REWE",
+    "Aldi",
+    "Kaufland",
+    "Edeka"
    ],
    "laeden_info": "üblich im Sortiment"
   }
