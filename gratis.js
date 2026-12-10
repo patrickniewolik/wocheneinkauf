@@ -50,6 +50,11 @@
 #gratis .g-w a.mine { border-color: var(--gold, var(--basil)); color: var(--gold, var(--basil)); font-weight: 600; }
 #gratis .g-w a.mine::before { content: "★ "; }
 #gratis .g-w small { flex-basis: 100%; font-size: 0.76rem; }
+#gratis .g-track { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 10px 0 4px; padding: 14px 16px;
+  background: var(--ink); color: var(--bg); text-decoration: none; border-radius: 2px; }
+#gratis .g-track span:first-child { display: flex; flex-direction: column; gap: 2px; }
+#gratis .g-track small { opacity: 0.75; font-size: 0.82rem; }
+#gratis .g-track span[aria-hidden] { font-size: 1.3rem; }
 #gratis .g-src { color: var(--muted); font-size: 0.8rem; margin-top: 12px; }
 #gratis .g-src a { color: inherit; }
 nav.jump a .g-badge { display: inline-block; min-width: 1.4em; margin-left: 4px; padding: 0 5px; border-radius: 999px; background: var(--new, #111); color: var(--new-ink, #fff); font-size: 0.7rem; letter-spacing: 0; text-align: center; }
@@ -89,6 +94,7 @@ nav.jump a .g-badge { display: inline-block; min-width: 1.4em; margin-left: 4px;
         <span class="g-t">${esc(a.titel)}${isNew(a) ? '<span class="g-new">Neu</span>' : ""}</span>${due(a)}
         <span class="g-m">${meta}</span>${where}
         <span class="g-act"><a href="${esc(a.link)}" target="_blank" rel="noopener">Zur Aktion ↗</a>
+        <a href="${esc(new URL("gratis-belege.html?add=" + encodeURIComponent(a.id), base).href)}">＋ Gekauft</a>
         <label><input type="checkbox"${done[a.id] ? " checked" : ""}> erledigt</label></span></li>`;
     };
 
@@ -101,6 +107,14 @@ nav.jump a .g-badge { display: inline-block; min-width: 1.4em; margin-left: 4px;
       return `<details class="g-cat"${i === 0 || nNew ? " open" : ""}><summary>${esc(LABEL[k] || k)}<span class="cnt">${list.length}${nNew ? ` · ${nNew} neu` : ""}</span></summary><ul>${list.map(li).join("")}</ul></details>`;
     }).join("");
 
+    function trackTxt() {
+      let b = {}; try { b = JSON.parse(localStorage.getItem("gratis-belege") || "{}"); } catch (e) {}
+      const l = Object.values(b).filter(x => !x.del);
+      if (!l.length) return "Gekaufte Artikel eintragen, Einreichen und Geld zurück abhaken";
+      const saved = l.filter(x => x.erhalten).reduce((s, x) => s + (x.betrag != null ? x.betrag : x.preis || 0), 0);
+      const todo = l.filter(x => !x.eingereicht).length;
+      return (saved / 100).toLocaleString("de-DE", { minimumFractionDigits: 2 }) + " € gespart" + (todo ? ` · ${todo} noch einreichen` : "");
+    }
     const stand = data.stand ? new Date(data.stand) : null;
     const standTxt = stand && !isNaN(stand) ? `Stand ${stand.getDate()}.${stand.getMonth() + 1}., ${String(stand.getHours()).padStart(2, "0")}:${String(stand.getMinutes()).padStart(2, "0")} Uhr` : "";
     const src = (data.quellen || []).map(q => `<a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.name)}</a>`).join(" · ");
@@ -109,6 +123,7 @@ nav.jump a .g-badge { display: inline-block; min-width: 1.4em; margin-left: 4px;
     sec.id = "gratis";
     sec.setAttribute("aria-labelledby", "gratis-h");
     sec.innerHTML = `<div class="g-head"><h2 id="gratis-h">Gratis testen</h2><span class="g-stand">${standTxt}</span></div>
+      <a class="g-track" href="${esc(new URL("gratis-belege.html", base).href)}"><span><b>Meine Gratis-Einkäufe</b><small>${trackTxt()}</small></span><span aria-hidden="true">→</span></a>
       <p class="g-intro">Kaufen, Kassenbon hochladen, Geld zurück. Aktionen aus allen Läden, nur Vegetarisches. Die dringendsten stehen oben. ★ = deine Läden; ein Tipp auf einen Laden zeigt die nächste Filiale in Google Maps. „Erledigt“ merkt sich dieses Gerät.</p>
       ${blocks || "<p>Gerade keine laufenden Aktionen.</p>"}
       <p class="g-src">Quellen: ${src}. Bedingungen immer auf der Aktionsseite prüfen.</p>`;

@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="de"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<meta name="robots" content="noindex, nofollow">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#f5efe4">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Meine Gratis-Einkäufe</title>
+<!-- Unterseite zu „Gratis testen“ (Wunsch vom 10.12.2026): gekaufte Aktionsartikel mit Kaufpreis eintragen,
+     „eingereicht“ und „Geld erhalten“ mit Datum abhaken, Zähler für die gesparte Summe.
+     Speichert auf dem Gerät (localStorage „gratis-belege“) und, sobald die Firestore-Regel für gratis/belege
+     freigegeben ist, zusätzlich gemeinsam in Firestore (dann auf allen Geräten gleich). Wird vom Wochenbau nicht angefasst. -->
+<style>
+:root {
+  --bg: #fffdf7; --surface: #fff; --tile: #eef6ea; --ink: #1d2721; --muted: #5b675f; --line: #ebe6da;
+  --basil: #1d8a4a; --rewe: #d1192b; --new: #ff5a1f; --new-ink: #fff;
+  --font-display: Georgia, serif; --font-body: system-ui, sans-serif; --font-mono: ui-monospace, monospace;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 24px max(16px, env(safe-area-inset-right, 0px)) 64px max(16px, env(safe-area-inset-left, 0px)); display: flex; flex-direction: column; gap: 28px; }
+h1, h2 { font-family: var(--font-display); margin: 0; }
+.eyebrow { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.09em; color: var(--muted); font-weight: 600; }
+.back { color: var(--ink); text-decoration: none; font-size: 0.86rem; letter-spacing: 0.12em; text-transform: uppercase; }
+.back:hover { color: var(--gold, var(--basil)); }
+.intro { display: flex; flex-direction: column; gap: 8px; }
+.meta { color: var(--muted); margin: 0; }
+
+/* Zähler */
+.stats { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.stat { background: var(--surface); padding: 16px 16px 14px; display: flex; flex-direction: column; gap: 2px; }
+.stat b { font-family: var(--font-display); font-size: 1.7rem; font-weight: 600; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.stat.main b { font-size: 2.4rem; color: var(--gold, var(--basil)); }
+.stat span { color: var(--muted); font-size: 0.8rem; }
+@media (max-width: 520px) { .stats { grid-template-columns: 1fr 1fr; } .stat.main { grid-column: 1 / -1; } }
+
+/* Formular */
+form.add { background: var(--surface); border: 1px solid var(--line); padding: 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+form.add label { display: flex; flex-direction: column; gap: 4px; font-size: 0.78rem; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; }
+form.add .full { grid-column: 1 / -1; }
+form.add input { font: inherit; font-size: 16px; text-transform: none; letter-spacing: 0; color: var(--ink); background: var(--bg); border: 1px solid var(--line); padding: 9px 10px; border-radius: 0; width: 100%; min-width: 0; }
+form.add input:focus { outline: 2px solid var(--gold, var(--basil)); outline-offset: -1px; }
+form.add .hint { grid-column: 1 / -1; color: var(--muted); font-size: 0.84rem; margin: -4px 0 0; min-height: 1em; }
+button.primary { grid-column: 1 / -1; font: inherit; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; font-size: 0.8rem; background: var(--ink); color: var(--bg); border: 0; padding: 12px; cursor: pointer; }
+
+/* Filter */
+.tabs { display: flex; gap: 0; border-bottom: 1px solid var(--line); overflow-x: auto; }
+.tabs button { font: inherit; background: none; border: 0; border-bottom: 2px solid transparent; padding: 8px 12px; color: var(--muted); cursor: pointer; white-space: nowrap; font-size: 0.86rem; }
+.tabs button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--gold, var(--basil)); font-weight: 600; }
+.tabs .n { font-variant-numeric: tabular-nums; margin-left: 4px; opacity: 0.7; }
+
+/* Einträge */
+ul.list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+li.b { background: var(--surface); border: 1px solid var(--line); padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }
+li.b.paid { border-left: 3px solid var(--gold, var(--basil)); }
+.b-top { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+.b-t { font-weight: 600; line-height: 1.3; }
+.b-t a { color: inherit; text-underline-offset: 3px; }
+.b-sub { color: var(--muted); font-size: 0.84rem; }
+.b-price { font-family: var(--font-display); font-size: 1.25rem; font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.steps { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.step { display: flex; flex-direction: column; gap: 4px; border: 1px solid var(--line); padding: 8px 10px; background: var(--bg); }
+.step label { display: flex; align-items: center; gap: 8px; cursor: pointer; font-weight: 500; font-size: 0.92rem; }
+.step input[type=checkbox] { width: 20px; height: 20px; accent-color: var(--ink); margin: 0; flex: none; }
+.step input[type=date] { font: inherit; font-size: 0.84rem; color: var(--muted); border: 0; background: transparent; padding: 0; min-width: 0; }
+.step.off input[type=date] { display: none; }
+.step .amt { display: flex; align-items: center; gap: 6px; font-size: 0.84rem; color: var(--muted); }
+.step .amt input { width: 5.5em; font: inherit; font-size: 0.9rem; border: 1px solid var(--line); background: var(--surface); padding: 2px 6px; }
+.step.off .amt { display: none; }
+.b-foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 0.82rem; color: var(--muted); }
+.b-foot .due.soon { color: var(--rewe); font-weight: 600; }
+.b-foot button { font: inherit; font-size: 0.82rem; background: none; border: 0; color: var(--muted); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; padding: 4px 0; }
+.empty { color: var(--muted); text-align: center; padding: 24px 0; }
+.sync { color: var(--muted); font-size: 0.8rem; }
+.sync.err { color: var(--rewe); }
+.tools { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 0.84rem; }
+.tools button, .tools label { font: inherit; font-size: 0.84rem; background: none; border: 0; padding: 0; color: var(--muted); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+</style>
+<link rel="stylesheet" href="luxus.css">
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="./#gratis">← Zurück zu Gratis testen</a>
+
+  <div class="intro">
+    <span class="eyebrow">Gratis testen · Geld zurück</span>
+    <h1>Meine Gratis-Einkäufe</h1>
+    <p class="meta">Trag ein, was du für eine Aktion gekauft hast. Danach hakst du „Eingereicht“ und später „Geld erhalten“ ab, das Datum wird automatisch gespeichert.</p>
+  </div>
+
+  <div class="stats" aria-live="polite">
+    <div class="stat main"><b id="s-saved">0,00 €</b><span>gespart (Geld erhalten)</span></div>
+    <div class="stat"><b id="s-wait">0,00 €</b><span>eingereicht, Geld kommt noch</span></div>
+    <div class="stat"><b id="s-todo">0</b><span>noch einzureichen</span></div>
+  </div>
+
+  <form class="add" id="add" autocomplete="off">
+    <label class="full">Produkt / Aktion
+      <input id="f-name" list="aktionen" required placeholder="z. B. Arla Skyr Drink">
+      <datalist id="aktionen"></datalist>
+    </label>
+    <label>Kaufpreis €
+      <input id="f-price" inputmode="decimal" placeholder="1,99" required>
+    </label>
+    <label>Gekauft am
+      <input id="f-date" type="date" required>
+    </label>
+    <label class="full">Laden (optional)
+      <input id="f-shop" list="laeden" placeholder="z. B. REWE">
+      <datalist id="laeden"><option value="REWE"><option value="Lidl"><option value="Aldi"><option value="Kaufland"><option value="Edeka"><option value="Penny"><option value="Netto"><option value="dm"><option value="Rossmann"></datalist>
+    </label>
+    <p class="hint" id="f-hint"></p>
+    <button class="primary" type="submit">Gekauft – eintragen</button>
+  </form>
+
+  <section aria-labelledby="list-h">
+    <h2 id="list-h" class="eyebrow" style="font-family: inherit; font-size: 0.72rem;">Deine Einträge</h2>
+    <div class="tabs" role="group" aria-label="Filter">
+      <button type="button" data-f="todo" aria-pressed="true">Einreichen<span class="n"></span></button>
+      <button type="button" data-f="wait" aria-pressed="false">Warte auf Geld<span class="n"></span></button>
+      <button type="button" data-f="paid" aria-pressed="false">Erledigt<span class="n"></span></button>
+      <button type="button" data-f="all" aria-pressed="false">Alle<span class="n"></span></button>
+    </div>
+    <ul class="list" id="list" style="margin-top: 12px;"></ul>
+  </section>
+
+  <div class="tools">
+    <span class="sync" id="sync"></span>
+    <button type="button" id="export">Sicherung herunterladen</button>
+    <label>Sicherung laden<input type="file" id="import" accept="application/json" hidden></label>
+  </div>
+</div>
+
+<script>
+(() => {
+  const KEY = "gratis-belege";
+  const FS = "https://firestore.googleapis.com/v1/projects/wocheneinkauf-58efa/databases/(default)/documents/gratis/belege";
+  const FS_KEY = "AIzaSyAgs6UvqIxzMKCl2jqmu9aUXxTkd82qfjY";
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  const todayISO = () => { const d = new Date(); d.setMinutes(d.getMinutes() - d.getTimezoneOffset()); return d.toISOString().slice(0, 10); };
+  const euro = c => (c / 100).toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " €";
+  const cents = s => { const n = parseFloat(String(s).replace(/\s|€/g, "").replace(",", ".")); return isFinite(n) && n >= 0 ? Math.round(n * 100) : null; };
+  const fmtD = s => { if (!s) return ""; const [y, m, d] = s.split("-"); return `${+d}.${+m}.${y}`; };
+  const daysTo = s => { const [y, m, d] = s.split("-").map(Number); const t = new Date(); t.setHours(0, 0, 0, 0); return Math.round((new Date(y, m - 1, d) - t) / 864e5); };
+
+  // Datenmodell: { id, name, aktion, link, bis, laden, preis (Cent), betrag (Cent, Erstattung), gekauft, eingereicht, erhalten, upd, del }
+  let items = {};
+  let aktionen = [];
+  let filter = "todo";
+  const keep = new Set(); // gerade abgehakte Einträge bleiben im aktuellen Reiter sichtbar, bis er gewechselt wird
+  let remote = null; // null = unbekannt, true = Firestore aktiv, false = nur Gerät
+
+  const loadLocal = () => { try { return JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { return {}; } };
+  const saveLocal = () => { try { localStorage.setItem(KEY, JSON.stringify(items)); } catch (e) {} };
+  items = loadLocal();
+
+  function merge(a, b) {
+    const out = { ...a };
+    Object.entries(b || {}).forEach(([id, x]) => { if (!out[id] || (x.upd || 0) > (out[id].upd || 0)) out[id] = x; });
+    return out;
+  }
+  function setSync(text, err) { const el = $("sync"); el.textContent = text; el.classList.toggle("err", !!err); }
+
+  async function pull() {
+    if (!(location.hostname || "").endsWith("github.io")) { remote = false; setSync("Gespeichert auf diesem Gerät."); return; }
+    try {
+      const r = await fetch(FS + "?key=" + FS_KEY, { cache: "no-store" });
+      if (r.status === 404) { remote = true; await push(); return; }
+      if (!r.ok) throw r.status;
+      const doc = await r.json();
+      const data = doc.fields && doc.fields.data && doc.fields.data.stringValue;
+      remote = true;
+      const before = JSON.stringify(items);
+      items = merge(items, data ? JSON.parse(data) : {});
+      saveLocal();
+      if (JSON.stringify(items) !== before) render();
+      setSync("Auf allen Geräten gleich · " + new Date().toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" }));
+    } catch (e) {
+      remote = false;
+      setSync("Gespeichert auf diesem Gerät. Lad dir ab und zu eine Sicherung herunter.");
+    }
+  }
+  async function push() {
+    saveLocal();
+    if (remote === false) return;
+    try {
+      const r = await fetch(FS + "?key=" + FS_KEY + "&updateMask.fieldPaths=data&updateMask.fieldPaths=at", {
+        method: "PATCH", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ fields: { data: { stringValue: JSON.stringify(items) }, at: { integerValue: String(Date.now()) } } })
+      });
+      if (!r.ok) throw r.status;
+      remote = true;
+      setSync("Auf allen Geräten gleich · " + new Date().toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" }));
+    } catch (e) {
+      if (remote === true) setSync("Nur auf diesem Gerät gespeichert, keine Verbindung.", true);
+    }
+  }
+  function update(id, patch) {
+    items[id] = { ...items[id], ...patch, upd: Date.now() };
+    render(); push();
+  }
+
+  const stateOf = x => x.erhalten ? "paid" : x.eingereicht ? "wait" : "todo";
+  function render() {
+    const list = Object.entries(items).filter(([, x]) => !x.del);
+    let saved = 0, wait = 0, todo = 0;
+    const counts = { todo: 0, wait: 0, paid: 0, all: list.length };
+    list.forEach(([, x]) => {
+      const s = stateOf(x); counts[s]++;
+      if (s === "paid") saved += x.betrag != null ? x.betrag : x.preis || 0;
+      if (s === "wait") wait += x.betrag != null ? x.betrag : x.preis || 0;
+      if (s === "todo") todo++;
+    });
+    $("s-saved").textContent = euro(saved);
+    $("s-wait").textContent = euro(wait);
+    $("s-todo").textContent = String(todo);
+    document.querySelectorAll(".tabs button").forEach(b => {
+      b.setAttribute("aria-pressed", String(b.dataset.f === filter));
+      b.querySelector(".n").textContent = counts[b.dataset.f] ? counts[b.dataset.f] : "";
+    });
+
+    const shown = list.filter(([id, x]) => filter === "all" || stateOf(x) === filter || keep.has(id))
+      .sort((a, b) => {
+        const A = a[1], B = b[1];
+        if (filter === "paid") return (B.erhalten || "").localeCompare(A.erhalten || "");
+        if (filter === "todo") return (A.bis || "9999").localeCompare(B.bis || "9999") || (A.gekauft || "").localeCompare(B.gekauft || "");
+        return (B.gekauft || "").localeCompare(A.gekauft || "");
+      });
+    const empty = { todo: "Nichts einzureichen. Neues trägst du oben ein.", wait: "Gerade wartest du auf kein Geld.", paid: "Noch nichts zurückbekommen.", all: "Noch keine Einträge." }[filter];
+    $("list").innerHTML = shown.length ? shown.map(([id, x]) => {
+      const due = !x.eingereicht && x.bis ? (() => { const n = daysTo(x.bis); return `<span class="due${n <= 3 ? " soon" : ""}">${n < 0 ? "Aktion vorbei – Einreichfrist auf der Aktionsseite prüfen" : n === 0 ? "Aktion endet heute" : `Aktion läuft bis ${fmtD(x.bis)}`}</span>`; })() : "<span></span>";
+      const betrag = x.betrag != null ? x.betrag : x.preis;
+      return `<li class="b${x.erhalten ? " paid" : ""}" data-id="${esc(id)}">
+        <div class="b-top"><div><div class="b-t">${x.link ? `<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.name)} ↗</a>` : esc(x.name)}</div>
+          <div class="b-sub">${x.laden ? esc(x.laden) + " · " : ""}gekauft am ${fmtD(x.gekauft)}</div></div>
+          <span class="b-price">${euro(x.preis || 0)}</span></div>
+        <div class="steps">
+          <div class="step${x.eingereicht ? "" : " off"}"><label><input type="checkbox" data-k="eingereicht"${x.eingereicht ? " checked" : ""}> Eingereicht</label>
+            <input type="date" data-d="eingereicht" value="${esc(x.eingereicht || "")}" aria-label="Eingereicht am"></div>
+          <div class="step${x.erhalten ? "" : " off"}"><label><input type="checkbox" data-k="erhalten"${x.erhalten ? " checked" : ""}> Geld erhalten</label>
+            <input type="date" data-d="erhalten" value="${esc(x.erhalten || "")}" aria-label="Geld erhalten am">
+            <span class="amt">Betrag <input inputmode="decimal" data-amt value="${(betrag / 100).toFixed(2).replace(".", ",")}" aria-label="Erstatteter Betrag in Euro"> €</span></div>
+        </div>
+        <div class="b-foot">${due}<span><button type="button" data-edit>Preis ändern</button> · <button type="button" data-del>Löschen</button></span></div>
+      </li>`;
+    }).join("") : `<li class="empty">${empty}</li>`;
+  }
+
+  $("list").addEventListener("change", e => {
+    const li = e.target.closest("li.b"); if (!li) return;
+    const id = li.dataset.id, x = items[id];
+    keep.add(id);
+    if (e.target.dataset.k) {
+      const k = e.target.dataset.k, on = e.target.checked, patch = { [k]: on ? todayISO() : "" };
+      if (k === "erhalten" && on && !x.eingereicht) patch.eingereicht = todayISO();
+      if (k === "eingereicht" && !on) patch.erhalten = "";
+      update(id, patch);
+    } else if (e.target.dataset.d) {
+      if (e.target.value) update(id, { [e.target.dataset.d]: e.target.value });
+    } else if (e.target.hasAttribute("data-amt")) {
+      const c = cents(e.target.value); if (c != null) update(id, { betrag: c });
+    }
+  });
+  $("list").addEventListener("click", e => {
+    const li = e.target.closest("li.b"); if (!li) return;
+    const id = li.dataset.id, x = items[id];
+    if (e.target.hasAttribute("data-del")) {
+      if (confirmInline(e.target)) update(id, { del: true });
+    } else if (e.target.hasAttribute("data-edit")) {
+      const v = prompt("Kaufpreis in €", ((x.preis || 0) / 100).toFixed(2).replace(".", ","));
+      const c = v == null ? null : cents(v);
+      if (c != null) update(id, { preis: c, betrag: x.betrag == null || x.betrag === x.preis ? c : x.betrag });
+    }
+  });
+  function confirmInline(btn) {
+    if (btn.dataset.sure) return true;
+    btn.dataset.sure = "1"; btn.textContent = "Wirklich löschen?";
+    setTimeout(() => { if (btn.isConnected) { delete btn.dataset.sure; btn.textContent = "Löschen"; } }, 4000);
+    return false;
+  }
+  document.querySelector(".tabs").addEventListener("click", e => {
+    const b = e.target.closest("button[data-f]"); if (!b) return;
+    filter = b.dataset.f; keep.clear(); render();
+  });
+
+  // Formular
+  $("f-date").value = todayISO();
+  function matchAktion() {
+    const v = $("f-name").value.trim().toLowerCase();
+    return aktionen.find(a => a.titel.toLowerCase() === v);
+  }
+  $("f-name").addEventListener("input", () => {
+    const a = matchAktion();
+    $("f-hint").textContent = a ? [a.erstattung && "Erstattung " + a.erstattung, a.bis && "Aktion bis " + fmtD(a.bis), a.laeden && a.laeden.length && "gibt's bei " + a.laeden.join(", ")].filter(Boolean).join(" · ") : "";
+    if (a && !$("f-shop").value && a.laeden && a.laeden.length) {
+      const mine = a.laeden.find(l => /^(lidl|rewe|aldi)/i.test(l));
+      if (mine) $("f-shop").placeholder = "z. B. " + mine;
+    }
+  });
+  $("add").addEventListener("submit", e => {
+    e.preventDefault();
+    const name = $("f-name").value.trim(), preis = cents($("f-price").value);
+    if (!name || preis == null) { $("f-hint").textContent = "Bitte Produkt und Kaufpreis eintragen (z. B. 1,99)."; return; }
+    const a = matchAktion();
+    const id = "b" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+    items[id] = { id, name, aktion: a ? a.id : "", link: a ? a.link : "", bis: a ? a.bis || "" : "", laden: $("f-shop").value.trim(),
+      preis, betrag: preis, gekauft: $("f-date").value || todayISO(), eingereicht: "", erhalten: "", upd: Date.now() };
+    $("add").reset(); $("f-date").value = todayISO(); $("f-hint").textContent = "";
+    filter = "todo"; keep.clear(); render(); push();
+    history.replaceState(null, "", location.pathname);
+  });
+
+  // Sicherung
+  $("export").addEventListener("click", () => {
+    const blob = new Blob([JSON.stringify(items, null, 1)], { type: "application/json" });
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "gratis-belege-" + todayISO() + ".json"; a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  });
+  $("import").addEventListener("change", async e => {
+    const f = e.target.files[0]; if (!f) return;
+    try { items = merge(items, JSON.parse(await f.text())); render(); push(); setSync("Sicherung geladen."); }
+    catch (err) { setSync("Die Datei konnte nicht gelesen werden.", true); }
+    e.target.value = "";
+  });
+
+  // Aktionen aus gratis.json für Vorschläge; ?add=<id> füllt das Formular vor
+  fetch("gratis.json?t=" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(d => {
+    if (!d) return;
+    aktionen = d.aktionen || [];
+    $("aktionen").innerHTML = aktionen.map(a => `<option value="${esc(a.titel)}">`).join("");
+    const pre = new URLSearchParams(location.search).get("add");
+    const a = pre && aktionen.find(x => x.id === pre);
+    if (a) { $("f-name").value = a.titel; $("f-name").dispatchEvent(new Event("input")); $("f-price").focus(); }
+  }).catch(() => {});
+
+  render();
+  pull();
+  document.addEventListener("visibilitychange", () => { if (!document.hidden && remote) pull(); });
+})();
+</script>
+<script>if ("serviceWorker" in navigator) { navigator.serviceWorker.register("sw.js").catch(() => {}); }</script>
+</body></html>
