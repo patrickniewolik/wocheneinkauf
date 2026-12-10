@@ -68,7 +68,8 @@ li.b.paid { border-left: 3px solid var(--gold, var(--basil)); }
 .step label { display: flex; align-items: center; gap: 8px; cursor: pointer; font-weight: 500; font-size: 0.92rem; }
 .step input[type=checkbox] { width: 20px; height: 20px; accent-color: var(--ink); margin: 0; flex: none; }
 .step input[type=date] { font: inherit; font-size: 0.84rem; color: var(--muted); border: 0; background: transparent; padding: 0; min-width: 0; }
-.step.off input[type=date] { display: none; }
+.step.off input[type=date], .step.off .nod { display: none; }
+.step .nod { color: var(--muted); font-size: 0.76rem; margin-top: -4px; }
 .step .amt { display: flex; align-items: center; gap: 6px; font-size: 0.84rem; color: var(--muted); }
 .step .amt input { width: 5.5em; font: inherit; font-size: 0.9rem; border: 1px solid var(--line); background: var(--surface); padding: 2px 6px; }
 .step.off .amt { display: none; }
@@ -146,7 +147,8 @@ li.b.paid { border-left: 3px solid var(--gold, var(--basil)); }
   const todayISO = () => { const d = new Date(); d.setMinutes(d.getMinutes() - d.getTimezoneOffset()); return d.toISOString().slice(0, 10); };
   const euro = c => (c / 100).toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " €";
   const cents = s => { const n = parseFloat(String(s).replace(/\s|€/g, "").replace(",", ".")); return isFinite(n) && n >= 0 ? Math.round(n * 100) : null; };
-  const fmtD = s => { if (!s) return ""; const [y, m, d] = s.split("-"); return `${+d}.${+m}.${y}`; };
+  const isD = s => /^\d{4}-\d{2}-\d{2}$/.test(s || "");
+  const fmtD = s => { if (!isD(s)) return ""; const [y, m, d] = s.split("-"); return `${+d}.${+m}.${y}`; };
   const daysTo = s => { const [y, m, d] = s.split("-").map(Number); const t = new Date(); t.setHours(0, 0, 0, 0); return Math.round((new Date(y, m - 1, d) - t) / 864e5); };
 
   // Datenmodell: { id, name, aktion, link, bis, laden, preis (Cent), betrag (Cent, Erstattung), gekauft, eingereicht, erhalten, upd, del }
@@ -228,7 +230,7 @@ li.b.paid { border-left: 3px solid var(--gold, var(--basil)); }
     const shown = list.filter(([id, x]) => filter === "all" || stateOf(x) === filter || keep.has(id))
       .sort((a, b) => {
         const A = a[1], B = b[1];
-        if (filter === "paid") return (B.erhalten || "").localeCompare(A.erhalten || "");
+        if (filter === "paid") return (isD(B.erhalten) ? B.erhalten : "").localeCompare(isD(A.erhalten) ? A.erhalten : "");
         if (filter === "todo") return (A.bis || "9999").localeCompare(B.bis || "9999") || (A.gekauft || "").localeCompare(B.gekauft || "");
         return (B.gekauft || "").localeCompare(A.gekauft || "");
       });
@@ -238,13 +240,13 @@ li.b.paid { border-left: 3px solid var(--gold, var(--basil)); }
       const betrag = x.betrag != null ? x.betrag : x.preis;
       return `<li class="b${x.erhalten ? " paid" : ""}" data-id="${esc(id)}">
         <div class="b-top"><div><div class="b-t">${x.link ? `<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.name)} ↗</a>` : esc(x.name)}</div>
-          <div class="b-sub">${x.laden ? esc(x.laden) + " · " : ""}gekauft am ${fmtD(x.gekauft)}</div></div>
+          <div class="b-sub">${[x.laden && esc(x.laden), isD(x.gekauft) ? "gekauft am " + fmtD(x.gekauft) : ""].filter(Boolean).join(" · ")}</div></div>
           <span class="b-price">${euro(x.preis || 0)}</span></div>
         <div class="steps">
           <div class="step${x.eingereicht ? "" : " off"}"><label><input type="checkbox" data-k="eingereicht"${x.eingereicht ? " checked" : ""}> Eingereicht</label>
-            <input type="date" data-d="eingereicht" value="${esc(x.eingereicht || "")}" aria-label="Eingereicht am"></div>
+            <input type="date" data-d="eingereicht" value="${isD(x.eingereicht) ? x.eingereicht : ""}" aria-label="Eingereicht am">${x.eingereicht && !isD(x.eingereicht) ? '<small class="nod">Datum unbekannt</small>' : ""}</div>
           <div class="step${x.erhalten ? "" : " off"}"><label><input type="checkbox" data-k="erhalten"${x.erhalten ? " checked" : ""}> Geld erhalten</label>
-            <input type="date" data-d="erhalten" value="${esc(x.erhalten || "")}" aria-label="Geld erhalten am">
+            <input type="date" data-d="erhalten" value="${isD(x.erhalten) ? x.erhalten : ""}" aria-label="Geld erhalten am">${x.erhalten && !isD(x.erhalten) ? '<small class="nod">Datum unbekannt</small>' : ""}
             <span class="amt">Betrag <input inputmode="decimal" data-amt value="${(betrag / 100).toFixed(2).replace(".", ",")}" aria-label="Erstatteter Betrag in Euro"> €</span></div>
         </div>
         <div class="b-foot">${due}<span><button type="button" data-edit>Preis ändern</button> · <button type="button" data-del>Löschen</button></span></div>
@@ -338,6 +340,23 @@ li.b.paid { border-left: 3px solid var(--gold, var(--basil)); }
     const a = pre && aktionen.find(x => x.id === pre);
     if (a) { $("f-name").value = a.titel; $("f-name").dispatchEvent(new Event("input")); $("f-price").focus(); }
   }).catch(() => {});
+
+  // Import über einen Link: gratis-belege.html#import=<base64url(JSON)>; die Daten stehen nur im Link, nicht im Repo
+  if (location.hash.startsWith("#import=")) {
+    try {
+      const b64 = location.hash.slice(8).replace(/-/g, "+").replace(/_/g, "/");
+      const json = new TextDecoder().decode(Uint8Array.from(atob(b64), c => c.charCodeAt(0)));
+      const inc = JSON.parse(json);
+      const neu = Object.keys(inc).filter(id => !items[id]).length;
+      items = merge(items, inc); saveLocal();
+      filter = "all";
+      setTimeout(() => { $("f-hint").textContent = neu ? `${neu} Einträge aus deiner Liste importiert.` : "Die Einträge aus dem Link waren schon da."; }, 50);
+    } catch (e) { setTimeout(() => setSync("Import-Link konnte nicht gelesen werden.", true), 50); }
+    history.replaceState(null, "", location.pathname);
+    setTimeout(push, 100);
+  }
+
+  window.addEventListener("hashchange", () => { if (location.hash.startsWith("#import=")) location.reload(); });
 
   render();
   pull();
