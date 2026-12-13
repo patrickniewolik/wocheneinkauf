@@ -1,5 +1,5 @@
 {
- "stand": "6.12.2026",
+ "stand": "13.12.2026",
  "kategorien": {
   "Paprika": "Gemüse & Obst",
   "Tomaten": "Gemüse & Obst",
@@ -2162,6 +2162,73 @@
    "src": [
     "LECKER (für 4, hier halbiert)",
     "https://www.lecker.de/champignon-gulasch-mit-tortelloni-128724.html"
+   ]
+  },
+  {
+   "id": "klassische-kaesespaetzle",
+   "title": "Klassische Käsespätzle mit Röstzwiebeln",
+   "time": "55 Min",
+   "portions": "2 Portionen",
+   "plan": "KW 51",
+   "ingredients": [
+    [
+     "250 g + ½ EL",
+     "Mehl",
+     null
+    ],
+    [
+     "3",
+     "Eier",
+     "Eier"
+    ],
+    [
+     "¾ TL",
+     "Salz",
+     null
+    ],
+    [
+     "1 Prise",
+     "Muskat",
+     null
+    ],
+    [
+     "ca. 60 ml",
+     "Mineralwasser mit Kohlensäure",
+     null
+    ],
+    [
+     "125 g",
+     "Bergkäse",
+     "Hartkäse"
+    ],
+    [
+     "1½",
+     "Zwiebeln",
+     null
+    ],
+    [
+     "10 g",
+     "Butter (plus etwas für die Form)",
+     "Butter"
+    ],
+    [
+     "1 Stiel",
+     "Petersilie",
+     "Petersilie"
+    ]
+   ],
+   "steps": [
+    "250 g Mehl, 3 Eier, ¾ TL Salz, Muskat und 60 ml Mineralwasser zu einem glatten, dickflüssigen Teig rühren und mindestens 15 Minuten ruhen lassen.",
+    "Bergkäse grob reiben. Reichlich Salzwasser aufkochen und eine Auflaufform mit etwas Butter fetten. Ofen auf 200 °C (Umluft 175 °C) vorheizen.",
+    "Den Teig portionsweise mit Spätzlehobel oder vom nassen Brett ins kochende Wasser schaben. Wenn die Spätzle oben schwimmen, mit der Schaumkelle herausheben und abtropfen lassen.",
+    "Spätzle und Bergkäse in der Form mischen und 10–15 Minuten überbacken.",
+    "Zwiebeln in dünne Ringe schneiden und in ½ EL Mehl wenden.",
+    "Zwiebeln in 10 g Butter goldbraun braten. Petersilie hacken.",
+    "Röstzwiebeln und Petersilie auf die Spätzle geben. Die zweite Portion abgedeckt kalt stellen und mit einem Schuss Wasser in der Pfanne aufwärmen."
+   ],
+   "src": [
+    "LECKER (für 4, hier halbiert; Schritte in eigenen Worten)",
+    "https://www.lecker.de/klassische-kaesespaetzle-33039.html"
    ]
   }
  ]
