@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13T07:47:00+01:00",
+ "stand": "2026-12-14T07:50:00+01:00",
  "start": "2026-12-04",
  "quellen": [
   {
@@ -12,58 +12,6 @@
   }
  ],
  "aktionen": [
-  {
-   "id": "mylove-mylife-vegan",
-   "titel": "MyLove-MyLife vegane Produkte",
-   "kategorie": "Lebensmittel",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-13",
-   "erstattung": "bis 8,37 €",
-   "hinweis": "",
-   "link": "https://www.dealdoktor.de/user-deals/gratis-testen-mylove-mylife-vegane-produkte-bis-zu-837-e-zurueck/",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "Denns BioMarkt",
-    "Alnatura"
-   ],
-   "laeden_info": "laut Aktion; Alnatura erst demnächst, online bei Knuspr"
-  },
-  {
-   "id": "mccain-pickers",
-   "titel": "McCain P!ckers",
-   "kategorie": "Lebensmittel",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-13",
-   "erstattung": "",
-   "hinweis": "Fingerfood aus dem Tiefkühlregal",
-   "link": "https://www.dealdoktor.de/user-deals/mccain-pckers-fingerfood-gratis-testen-ab-02-11-2026/",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "REWE",
-    "Kaufland",
-    "Edeka"
-   ],
-   "laeden_info": "laut Nutzern dort gesehen"
-  },
-  {
-   "id": "pahmeyer-wedges",
-   "titel": "Pahmeyer Wedges mit Kräutern 350 g",
-   "kategorie": "Lebensmittel",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-13",
-   "erstattung": "bis 2,99 €",
-   "hinweis": "",
-   "link": "https://www.dealdoktor.de/user-deals/ab-02-11-pahmeyer-wedges-mit-kraeutern-350-g-gratis-testen-bis-zu-299-e-cashback/",
-   "gefunden": "2026-12-04",
-   "laeden": [],
-   "laeden_info": "Laden nicht bekannt, Tiefkühlregal im Supermarkt"
-  },
   {
    "id": "schwartau-the-jam",
    "titel": "Schwartau The Jam",
@@ -335,44 +283,6 @@
    "laeden_info": "laut Aktion"
   },
   {
-   "id": "dove-body-mind",
-   "titel": "Dove body+mind Serum-Duschgel oder Duschschaum",
-   "kategorie": "Drogerie & Haushalt",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-13",
-   "erstattung": "100 %",
-   "hinweis": "",
-   "link": "https://www.dealdoktor.de/user-deals/100-cashback-auf-dove-bodymind-serum-duschgel-und-duschschaum-bei-dm-rossmann-mueller-und-budni/",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "dm",
-    "Rossmann",
-    "Müller"
-   ],
-   "laeden_info": "laut Aktion"
-  },
-  {
-   "id": "tetesept-kreatin",
-   "titel": "tetesept Kreatin + Magnesium",
-   "kategorie": "Drogerie & Haushalt",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-13",
-   "erstattung": "100 %",
-   "hinweis": "",
-   "link": "https://www.dealdoktor.de/user-deals/100-cashback-auf-tetesept-kreatin-magnesium-bei-rossmann-dm-mueller/",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "dm",
-    "Rossmann",
-    "Müller"
-   ],
-   "laeden_info": "laut Aktion"
-  },
-  {
    "id": "oral-b-3d-white",
    "titel": "Oral-B 3D White Clinical Zahnpasta 75 ml",
    "kategorie": "Drogerie & Haushalt",
@@ -472,57 +382,6 @@
    "laeden_info": "üblich im Sortiment"
   },
   {
-   "id": "rewe-test-schwartau-the-jam",
-   "titel": "Schwartau The Jam Konfitüre",
-   "kategorie": "Produkttest",
-   "art": "Produkttest (Bewerbung)",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-13",
-   "erstattung": "",
-   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
-   "link": "https://www.dealdoktor.de/goto/deal/548628/",
-   "gefunden": "2026-12-08",
-   "laeden": [
-    "REWE"
-   ],
-   "laeden_info": "laut Aktion"
-  },
-  {
-   "id": "rewe-test-bio-vanillepaste",
-   "titel": "REWE Bio Vanillepaste",
-   "kategorie": "Produkttest",
-   "art": "Produkttest (Bewerbung)",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-13",
-   "erstattung": "",
-   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
-   "link": "https://www.dealdoktor.de/goto/deal/548628/",
-   "gefunden": "2026-12-08",
-   "laeden": [
-    "REWE"
-   ],
-   "laeden_info": "laut Aktion"
-  },
-  {
-   "id": "rewe-test-ja-griessbrei-milchreis",
-   "titel": "ja! Grießbrei und Milchreis",
-   "kategorie": "Produkttest",
-   "art": "Produkttest (Bewerbung)",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-13",
-   "erstattung": "",
-   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
-   "link": "https://www.dealdoktor.de/goto/deal/548628/",
-   "gefunden": "2026-12-08",
-   "laeden": [
-    "REWE"
-   ],
-   "laeden_info": "laut Aktion"
-  },
-  {
    "id": "rewe-test-ja-schokobrezeln",
    "titel": "ja! Schokobrezeln",
    "kategorie": "Produkttest",
@@ -559,6 +418,76 @@
     "Edeka"
    ],
    "laeden_info": "üblich im Sortiment"
+  },
+  {
+   "id": "rewe-test-ja-desserts-sahnehaube",
+   "titel": "ja! Desserts mit Sahnehaube",
+   "kategorie": "Produkttest",
+   "art": "Produkttest (Bewerbung)",
+   "wo": "",
+   "ab": "",
+   "bis": "2026-12-20",
+   "erstattung": "",
+   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
+   "link": "https://www.dealdoktor.de/goto/deal/548628/",
+   "gefunden": "2026-12-14",
+   "laeden": [
+    "REWE"
+   ],
+   "laeden_info": "laut Aktion"
+  },
+  {
+   "id": "rewe-test-ja-donauwelle",
+   "titel": "ja! Donauwelle",
+   "kategorie": "Produkttest",
+   "art": "Produkttest (Bewerbung)",
+   "wo": "",
+   "ab": "",
+   "bis": "2026-12-20",
+   "erstattung": "",
+   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
+   "link": "https://www.dealdoktor.de/goto/deal/548628/",
+   "gefunden": "2026-12-14",
+   "laeden": [
+    "REWE"
+   ],
+   "laeden_info": "laut Aktion"
+  },
+  {
+   "id": "juuz-protein-limo",
+   "titel": "JUUZ Protein Limo",
+   "kategorie": "Lebensmittel",
+   "art": "Geld zurück",
+   "wo": "",
+   "ab": "2026-12-14",
+   "bis": "2027-01-31",
+   "erstattung": "bis 2,50 € pro Dose, bis zu 3 Dosen",
+   "hinweis": "Kassenbon bis 14.2. hochladen, Pfand wird nicht erstattet",
+   "link": "https://www.dealdoktor.de/user-deals/juuz-protein-limo-gratis-testen/",
+   "gefunden": "2026-12-14",
+   "laeden": [
+    "dm",
+    "Kaufland"
+   ],
+   "laeden_info": "laut Nutzern dort gesehen; laut Aktion nur Supermärkte und Drogerien"
+  },
+  {
+   "id": "ovomaltine-crunchy",
+   "titel": "Ovomaltine Crunchy Brotaufstrich",
+   "kategorie": "Lebensmittel",
+   "art": "Geld zurück",
+   "wo": "",
+   "ab": "2027-01-04",
+   "bis": "2027-06-30",
+   "erstattung": "100 %, max. 3,69 €",
+   "hinweis": "170 Einlösungen pro Tag",
+   "link": "https://www.dealdoktor.de/user-deals/vorankuendigung-ab-04-01-ovomaltine-crunchy-brotaufstrich-gratis-testen/",
+   "gefunden": "2026-12-14",
+   "laeden": [
+    "REWE",
+    "Edeka"
+   ],
+   "laeden_info": "laut Nutzern dort gesehen"
   }
  ],
  "meine_laeden": [
