@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15T07:47:00+01:00",
+ "stand": "2026-12-16T07:47:00+01:00",
  "start": "2026-12-04",
  "quellen": [
   {
@@ -12,43 +12,6 @@
   }
  ],
  "aktionen": [
-  {
-   "id": "schwartau-the-jam",
-   "titel": "Schwartau The Jam",
-   "kategorie": "Lebensmittel",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-15",
-   "erstattung": "",
-   "hinweis": "",
-   "link": "https://www.dealdoktor.de/user-deals/schwartau-the-jam-gratis-testen/",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "REWE",
-    "Kaufland",
-    "Edeka"
-   ],
-   "laeden_info": "laut Nutzern dort gesehen"
-  },
-  {
-   "id": "pepsi-schwipschwap-7up",
-   "titel": "Pepsi, Schwip Schwap oder 7UP",
-   "kategorie": "Lebensmittel",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-15",
-   "erstattung": "bis 2,78 €",
-   "hinweis": "1-l-Mehrwegflasche",
-   "link": "https://www.dealdoktor.de/user-deals/pepsi-schwip-schwap-7up-gratis-testen-bis-zu-278-e-cashback-sichern/",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "REWE",
-    "Edeka"
-   ],
-   "laeden_info": "laut Nutzern dort gesehen"
-  },
   {
    "id": "arla-skyr-drink",
    "titel": "Arla Skyr Drink",
