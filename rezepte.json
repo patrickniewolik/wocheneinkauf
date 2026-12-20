@@ -1,5 +1,5 @@
 {
- "stand": "13.12.2026",
+ "stand": "20.12.2026",
  "kategorien": {
   "Paprika": "Gemüse & Obst",
   "Tomaten": "Gemüse & Obst",
@@ -2229,6 +2229,110 @@
    "src": [
     "LECKER (für 4, hier halbiert; Schritte in eigenen Worten)",
     "https://www.lecker.de/klassische-kaesespaetzle-33039.html"
+   ]
+  },
+  {
+   "id": "gnocchi-pilz-walnussbutter-apfel-rotkohl",
+   "title": "Gnocchi mit Pilz-Walnussbutter und Apfel-Rotkohl",
+   "time": "50 Min",
+   "portions": "2 Portionen",
+   "plan": "KW 52",
+   "ingredients": [
+    [
+     "600 g",
+     "Rotkohl (gut die Hälfte vom Kopf)",
+     null
+    ],
+    [
+     "1",
+     "Zwiebel",
+     null
+    ],
+    [
+     "15 g",
+     "Butterschmalz (oder Öl)",
+     null
+    ],
+    [
+     "2 (ca. 325 g)",
+     "Äpfel",
+     null
+    ],
+    [
+     "250 ml",
+     "Apfelsaft",
+     null
+    ],
+    [
+     "100 ml",
+     "Gemüsebrühe",
+     null
+    ],
+    [
+     "2",
+     "Gewürznelken",
+     null
+    ],
+    [
+     "½",
+     "Zimtstange",
+     null
+    ],
+    [
+     "1",
+     "Lorbeerblatt",
+     null
+    ],
+    [
+     "ca. 1 EL",
+     "Zucker",
+     null
+    ],
+    [
+     "375 g",
+     "Champignons",
+     "Pilze"
+    ],
+    [
+     "25 g",
+     "Walnusskerne",
+     null
+    ],
+    [
+     "400 g",
+     "Gnocchi (von letzter Woche)",
+     "Gnocchi"
+    ],
+    [
+     "40 g",
+     "Butter",
+     "Butter"
+    ],
+    [
+     "1–2 EL",
+     "Obstessig",
+     null
+    ],
+    [
+     "",
+     "Salz, Pfeffer, Muskat",
+     null
+    ]
+   ],
+   "steps": [
+    "Rotkohl in feine Streifen schneiden, Zwiebel würfeln.",
+    "15 g Butterschmalz in einem Topf erhitzen und Zwiebel mit dem Rotkohl kurz anschmoren.",
+    "Äpfel vierteln, entkernen und in dünne Scheiben schneiden.",
+    "Äpfel, 250 ml Apfelsaft, 100 ml Brühe, Nelken, Zimtstange, Lorbeerblatt, etwas Salz und ½ EL Zucker zum Rotkohl geben und zugedeckt etwa 30 Minuten kochen.",
+    "Champignons in Scheiben schneiden, Walnusskerne grob hacken.",
+    "Gnocchi etwa 2 Minuten in Salzwasser kochen und abtropfen lassen.",
+    "20 g Butter in einer Pfanne erhitzen und die Champignons goldbraun braten.",
+    "Walnusskerne und 20 g Butter dazugeben, aufschäumen lassen und die Gnocchi darin schwenken. Mit Salz, Pfeffer und Muskat würzen.",
+    "Rotkohl mit Salz, Pfeffer, 1–2 EL Obstessig und dem übrigen Zucker abschmecken und mit den Gnocchi anrichten. Die zweite Portion kalt stellen."
+   ],
+   "src": [
+    "LECKER (Portionen nicht angegeben, nach kcal für 2 gerechnet; Schritte in eigenen Worten)",
+    "https://www.lecker.de/gnocchi-mit-pilz-walnussbutter-und-apfel-rotkohl-49065.html"
    ]
   }
  ]
