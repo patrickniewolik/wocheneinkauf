@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T07:47:00+01:00",
+ "stand": "2026-12-20T07:50:00+01:00",
  "start": "2026-12-04",
  "quellen": [
   {
@@ -449,6 +449,78 @@
    "laeden": [
     "REWE",
     "Edeka"
+   ],
+   "laeden_info": "laut Nutzern dort gesehen"
+  },
+  {
+   "id": "rewe-test-ja-milchbroetchen",
+   "titel": "ja! Milchbrötchen",
+   "kategorie": "Produkttest",
+   "art": "Produkttest (Bewerbung)",
+   "wo": "",
+   "ab": "",
+   "bis": "2026-12-27",
+   "erstattung": "",
+   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
+   "link": "https://www.dealdoktor.de/goto/deal/548628/",
+   "gefunden": "2026-12-20",
+   "laeden": [
+    "REWE"
+   ],
+   "laeden_info": "laut Aktion"
+  },
+  {
+   "id": "rewe-test-ja-milchdessert-schoko-haselnuss",
+   "titel": "ja! Milchdessert Schoko-Haselnuss",
+   "kategorie": "Produkttest",
+   "art": "Produkttest (Bewerbung)",
+   "wo": "",
+   "ab": "",
+   "bis": "2026-12-27",
+   "erstattung": "",
+   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
+   "link": "https://www.dealdoktor.de/goto/deal/548628/",
+   "gefunden": "2026-12-20",
+   "laeden": [
+    "REWE"
+   ],
+   "laeden_info": "laut Aktion"
+  },
+  {
+   "id": "bens-original-express",
+   "titel": "Ben's Original Express-Reis oder Street Food Noodles",
+   "kategorie": "Lebensmittel",
+   "art": "Geld zurück",
+   "wo": "",
+   "ab": "",
+   "bis": "2027-03-07",
+   "erstattung": "bis 3,99 €",
+   "hinweis": "1× pro Person",
+   "link": "https://www.dealdoktor.de/user-deals/neues-jahr-schneller-genuss-jetzt-bens-original-testen-geld-zurueck-sichern/",
+   "gefunden": "2026-12-20",
+   "laeden": [
+    "REWE",
+    "Lidl",
+    "Kaufland",
+    "Edeka"
+   ],
+   "laeden_info": "üblich im Sortiment; laut Aktion alle Supermärkte"
+  },
+  {
+   "id": "dr-oetker-high-fibre",
+   "titel": "Dr. Oetker High Fibre Drink",
+   "kategorie": "Lebensmittel",
+   "art": "Geld zurück",
+   "wo": "",
+   "ab": "2027-01-01",
+   "bis": "2027-03-14",
+   "erstattung": "100 %",
+   "hinweis": "3.000 pro Woche, 1× pro Person; Bon bis 28.3. hochladen",
+   "link": "https://www.dealdoktor.de/user-deals/gzg-ab-01-01-2027-dr-oetker-high-fibre-drink-gratis-testen-100-cashback/",
+   "gefunden": "2026-12-20",
+   "laeden": [
+    "REWE",
+    "Globus"
    ],
    "laeden_info": "laut Nutzern dort gesehen"
   }
