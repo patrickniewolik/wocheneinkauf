@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T07:50:00+01:00",
+ "stand": "2026-12-21T07:47:00+01:00",
  "start": "2026-12-04",
  "quellen": [
   {
@@ -12,25 +12,6 @@
   }
  ],
  "aktionen": [
-  {
-   "id": "arla-skyr-drink",
-   "titel": "Arla Skyr Drink",
-   "kategorie": "Lebensmittel",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-20",
-   "erstattung": "",
-   "hinweis": "555 Erstattungen pro Tag, bis zu 3× pro Person",
-   "link": "https://www.dealdoktor.de/user-deals/arla-skyr-drink-gratis-testenab-09-11-2026/",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "REWE",
-    "Kaufland",
-    "Globus"
-   ],
-   "laeden_info": "laut Nutzern dort gesehen"
-  },
   {
    "id": "yfood",
    "titel": "yfood Trinkmahlzeit",
@@ -381,40 +362,6 @@
     "Edeka"
    ],
    "laeden_info": "üblich im Sortiment"
-  },
-  {
-   "id": "rewe-test-ja-desserts-sahnehaube",
-   "titel": "ja! Desserts mit Sahnehaube",
-   "kategorie": "Produkttest",
-   "art": "Produkttest (Bewerbung)",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-20",
-   "erstattung": "",
-   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
-   "link": "https://www.dealdoktor.de/goto/deal/548628/",
-   "gefunden": "2026-12-14",
-   "laeden": [
-    "REWE"
-   ],
-   "laeden_info": "laut Aktion"
-  },
-  {
-   "id": "rewe-test-ja-donauwelle",
-   "titel": "ja! Donauwelle",
-   "kategorie": "Produkttest",
-   "art": "Produkttest (Bewerbung)",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-20",
-   "erstattung": "",
-   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
-   "link": "https://www.dealdoktor.de/goto/deal/548628/",
-   "gefunden": "2026-12-14",
-   "laeden": [
-    "REWE"
-   ],
-   "laeden_info": "laut Aktion"
   },
   {
    "id": "juuz-protein-limo",
