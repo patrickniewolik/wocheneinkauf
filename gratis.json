@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-24T07:47:00+01:00",
+ "stand": "2026-12-25T07:47:00+01:00",
  "start": "2026-12-04",
  "quellen": [
   {
@@ -12,27 +12,6 @@
   }
  ],
  "aktionen": [
-  {
-   "id": "yfood",
-   "titel": "yfood Trinkmahlzeit",
-   "kategorie": "Lebensmittel",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-24",
-   "erstattung": "100 %",
-   "hinweis": "555 Erstattungen pro Tag",
-   "link": "https://www.mydealz.de/deals/gzg-yfood-gratis-testen-50000-einlosungen-555-taglich-2844862",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "REWE",
-    "dm",
-    "Rossmann",
-    "Kaufland",
-    "Edeka"
-   ],
-   "laeden_info": "üblich im Sortiment"
-  },
   {
    "id": "milka-pralinen",
    "titel": "Milka Pralinen",
