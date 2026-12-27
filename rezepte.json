@@ -2334,6 +2334,73 @@
     "LECKER (Portionen nicht angegeben, nach kcal für 2 gerechnet; Schritte in eigenen Worten)",
     "https://www.lecker.de/gnocchi-mit-pilz-walnussbutter-und-apfel-rotkohl-49065.html"
    ]
+  },
+  {
+   "id": "rotkohl-gnocchi-feta-walnuesse",
+   "title": "Rotkohl-Gnocchi mit Feta und kandierten Walnüssen",
+   "time": "45 Min",
+   "portions": "2 Portionen",
+   "plan": "KW 53",
+   "ingredients": [
+    [
+     "300 g",
+     "Gnocchi (von letzter Woche)"
+    ],
+    [
+     "300 g",
+     "Rotkohl (vom Kopf von letzter Woche)"
+    ],
+    [
+     "½",
+     "rote Zwiebel"
+    ],
+    [
+     "60 ml",
+     "Orangensaft (1 Orange)"
+    ],
+    [
+     "80 g",
+     "Feta (Rest für Brot oder Salat)"
+    ],
+    [
+     "40 g",
+     "Walnüsse"
+    ],
+    [
+     "2 EL",
+     "Wasser"
+    ],
+    [
+     "1 EL",
+     "Honig"
+    ],
+    [
+     "1 EL",
+     "Olivenöl"
+    ],
+    [
+     "1 EL",
+     "Butter"
+    ],
+    [
+     "",
+     "Salz, Pfeffer"
+    ]
+   ],
+   "steps": [
+    "Rotkohl vom Strunk schneiden und grob hacken, die rote Zwiebel fein würfeln.",
+    "1 EL Olivenöl in einer großen Pfanne erhitzen und die Zwiebel glasig dünsten.",
+    "Rotkohl dazugeben, leicht salzen und etwa 5 Minuten bei mittlerer Hitze braten.",
+    "60 ml Orangensaft angießen und den Rotkohl zugedeckt etwa 15 Minuten schmoren.",
+    "In einer zweiten Pfanne 2 EL Wasser mit 1 EL Honig erwärmen, die Walnüsse dazugeben und rühren, bis sie glänzen. Auf Backpapier abkühlen lassen.",
+    "1 EL Butter in derselben Pfanne erhitzen und die Gnocchi darin goldbraun braten.",
+    "Gnocchi unter den Rotkohl mischen, salzen und pfeffern.",
+    "Mit gewürfeltem Feta und den Walnüssen bestreuen. Die Hälfte für morgen kalt stellen, Feta und Nüsse erst morgen drüber."
+   ],
+   "src": [
+    "Familienkost (für 5, hier auf 2 umgerechnet; Schritte in eigenen Worten)",
+    "https://server1.familienkost.de/rezept_rotkohl-gnocchi.pdf"
+   ]
   }
  ]
 }
