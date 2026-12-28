@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-27T07:47:00+01:00",
+ "stand": "2026-12-28T07:50:00+01:00",
  "start": "2026-12-04",
  "quellen": [
   {
@@ -12,25 +12,6 @@
   }
  ],
  "aktionen": [
-  {
-   "id": "milka-pralinen",
-   "titel": "Milka Pralinen",
-   "kategorie": "Lebensmittel",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-27",
-   "erstattung": "",
-   "hinweis": "2.500 pro Woche",
-   "link": "https://www.dealdoktor.de/user-deals/milka-gratis-schenken-sag-es-mit-milka-pralinen-gratis-testen/",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "REWE",
-    "Kaufland",
-    "Penny"
-   ],
-   "laeden_info": "laut Aktion alle Supermärkte, Discounter und Drogerien; laut Nutzern dort gesehen"
-  },
   {
    "id": "trek-protein-oat",
    "titel": "TREK Protein Oat Bars (3er-Pack)",
@@ -379,40 +360,6 @@
    "laeden_info": "laut Nutzern dort gesehen"
   },
   {
-   "id": "rewe-test-ja-milchbroetchen",
-   "titel": "ja! Milchbrötchen",
-   "kategorie": "Produkttest",
-   "art": "Produkttest (Bewerbung)",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-27",
-   "erstattung": "",
-   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
-   "link": "https://www.dealdoktor.de/goto/deal/548628/",
-   "gefunden": "2026-12-20",
-   "laeden": [
-    "REWE"
-   ],
-   "laeden_info": "laut Aktion"
-  },
-  {
-   "id": "rewe-test-ja-milchdessert-schoko-haselnuss",
-   "titel": "ja! Milchdessert Schoko-Haselnuss",
-   "kategorie": "Produkttest",
-   "art": "Produkttest (Bewerbung)",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-27",
-   "erstattung": "",
-   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
-   "link": "https://www.dealdoktor.de/goto/deal/548628/",
-   "gefunden": "2026-12-20",
-   "laeden": [
-    "REWE"
-   ],
-   "laeden_info": "laut Aktion"
-  },
-  {
    "id": "bens-original-express",
    "titel": "Ben's Original Express-Reis oder Street Food Noodles",
    "kategorie": "Lebensmittel",
@@ -447,6 +394,75 @@
    "laeden": [
     "REWE",
     "Globus"
+   ],
+   "laeden_info": "laut Nutzern dort gesehen"
+  },
+  {
+   "id": "rewe-test-ja-joghurt-griechisch",
+   "titel": "ja! Joghurt nach griechischer Art",
+   "kategorie": "Produkttest",
+   "art": "Produkttest (Bewerbung)",
+   "wo": "",
+   "ab": "",
+   "bis": "2027-01-03",
+   "erstattung": "",
+   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
+   "link": "https://www.dealdoktor.de/goto/deal/548628/",
+   "gefunden": "2026-12-28",
+   "laeden": [
+    "REWE"
+   ],
+   "laeden_info": "laut Aktion"
+  },
+  {
+   "id": "rewe-test-ja-mini-mozzarella",
+   "titel": "ja! Mini Mozzarella",
+   "kategorie": "Produkttest",
+   "art": "Produkttest (Bewerbung)",
+   "wo": "",
+   "ab": "",
+   "bis": "2027-01-03",
+   "erstattung": "",
+   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
+   "link": "https://www.dealdoktor.de/goto/deal/548628/",
+   "gefunden": "2026-12-28",
+   "laeden": [
+    "REWE"
+   ],
+   "laeden_info": "laut Aktion"
+  },
+  {
+   "id": "be-kind-protein-max",
+   "titel": "Be-Kind Protein Max Riegel",
+   "kategorie": "Lebensmittel",
+   "art": "Geld zurück",
+   "wo": "",
+   "ab": "2027-01-04",
+   "bis": "2027-03-14",
+   "erstattung": "100 % (1 Riegel)",
+   "hinweis": "250 pro Tag",
+   "link": "https://www.dealdoktor.de/user-deals/be-kind-protein-max-250x-taeglich-gratis-testen/",
+   "gefunden": "2026-12-28",
+   "laeden": [
+    "REWE",
+    "Edeka"
+   ],
+   "laeden_info": "laut Nutzern dort gesehen"
+  },
+  {
+   "id": "glow25-ehrmann",
+   "titel": "Glow 25 Coffee Drink (Ehrmann)",
+   "kategorie": "Lebensmittel",
+   "art": "Geld zurück",
+   "wo": "",
+   "ab": "2027-01-04",
+   "bis": "2027-04-30",
+   "erstattung": "100 % (1 Produkt)",
+   "hinweis": "111 pro Tag, ab 8 Uhr",
+   "link": "https://www.dealdoktor.de/user-deals/glow-25-made-by-ehrmann-gratis-testen/",
+   "gefunden": "2026-12-28",
+   "laeden": [
+    "REWE"
    ],
    "laeden_info": "laut Nutzern dort gesehen"
   }
