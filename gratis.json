@@ -1,475 +1,475 @@
 {
- "stand": "2026-12-28T07:50:00+01:00",
- "start": "2026-12-04",
- "quellen": [
-  {
-   "name": "DealDoktor – Gratis testen",
-   "url": "https://www.dealdoktor.de/gratisartikel-kostenlos/gratis-testen/"
-  },
-  {
-   "name": "mydealz – Geld zurück",
-   "url": "https://www.mydealz.de/gruppe/geld-zurueck"
-  }
- ],
- "aktionen": [
-  {
-   "id": "trek-protein-oat",
-   "titel": "TREK Protein Oat Bars (3er-Pack)",
-   "kategorie": "Lebensmittel",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-31",
-   "erstattung": "",
-   "hinweis": "nur Aktionspackung",
-   "link": "https://www.dealdoktor.de/user-deals/geld-zurueck-deal-von-lotus-bakeries-5000-einloesungen/",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "Edeka",
-    "Marktkauf"
-   ],
-   "laeden_info": "laut Nutzern dort gesehen, oft bei den Nahrungsergänzungsmitteln"
-  },
-  {
-   "id": "rockstar-energy",
-   "titel": "Rockstar Energy",
-   "kategorie": "Lebensmittel",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-31",
-   "erstattung": "bis zu 2 Dosen",
-   "hinweis": "nur Aktionspackung",
-   "link": "https://www.dealdoktor.de/user-deals/rockstar-geschmacksgarantie-2026-mit-bis-zu-2-energy-drinks-gratis-testen/",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "REWE",
+  "stand": "2026-12-29T07:50:00+01:00",
+  "start": "2026-12-04",
+  "quellen": [
+    {
+      "name": "DealDoktor – Gratis testen",
+      "url": "https://www.dealdoktor.de/gratisartikel-kostenlos/gratis-testen/"
+    },
+    {
+      "name": "mydealz – Geld zurück",
+      "url": "https://www.mydealz.de/gruppe/geld-zurueck"
+    }
+  ],
+  "aktionen": [
+    {
+      "id": "trek-protein-oat",
+      "titel": "TREK Protein Oat Bars (3er-Pack)",
+      "kategorie": "Lebensmittel",
+      "art": "Geld zurück",
+      "wo": "",
+      "ab": "",
+      "bis": "2026-12-31",
+      "erstattung": "",
+      "hinweis": "nur Aktionspackung",
+      "link": "https://www.dealdoktor.de/user-deals/geld-zurueck-deal-von-lotus-bakeries-5000-einloesungen/",
+      "gefunden": "2026-12-04",
+      "laeden": [
+        "Edeka",
+        "Marktkauf"
+      ],
+      "laeden_info": "laut Nutzern dort gesehen, oft bei den Nahrungsergänzungsmitteln"
+    },
+    {
+      "id": "rockstar-energy",
+      "titel": "Rockstar Energy",
+      "kategorie": "Lebensmittel",
+      "art": "Geld zurück",
+      "wo": "",
+      "ab": "",
+      "bis": "2026-12-31",
+      "erstattung": "bis zu 2 Dosen",
+      "hinweis": "nur Aktionspackung",
+      "link": "https://www.dealdoktor.de/user-deals/rockstar-geschmacksgarantie-2026-mit-bis-zu-2-energy-drinks-gratis-testen/",
+      "gefunden": "2026-12-04",
+      "laeden": [
+        "REWE",
+        "Lidl",
+        "Kaufland",
+        "Edeka",
+        "Penny"
+      ],
+      "laeden_info": "laut Nutzern dort gesehen, Dose mit goldener Lasche"
+    },
+    {
+      "id": "wagner-pizzeria",
+      "titel": "Wagner Pizzeria Style",
+      "kategorie": "Lebensmittel",
+      "art": "Geld zurück",
+      "wo": "",
+      "ab": "",
+      "bis": "2027-01-14",
+      "erstattung": "bis 4,95 €",
+      "hinweis": "vegetarische Sorte wählen (z. B. Margherita)",
+      "link": "https://www.dealdoktor.de/user-deals/wagner-pizzeria-style-gratis-testen-1-pizza-gratis-bis-zu-495-e-cashback/",
+      "gefunden": "2026-12-04",
+      "laeden": [
+        "REWE",
+        "Edeka"
+      ],
+      "laeden_info": "laut Nutzern dort gesehen"
+    },
+    {
+      "id": "rockstar-mocktails",
+      "titel": "Rockstar Mocktails",
+      "kategorie": "Lebensmittel",
+      "art": "Geld zurück",
+      "wo": "",
+      "ab": "",
+      "bis": "2027-02-28",
+      "erstattung": "1,19 € je Dose, bis zu 3 Dosen",
+      "hinweis": "",
+      "link": "https://www.dealdoktor.de/user-deals/rockstar-mocktails-aktion-119-e-cashback-fuer-bis-zu-3-dosen-sichern/",
+      "gefunden": "2026-12-04",
+      "laeden": [
+        "REWE"
+      ],
+      "laeden_info": "laut Nutzern dort gesehen, Dose mit goldener Lasche"
+    },
+    {
+      "id": "green-mountain-vegan",
+      "titel": "Green Mountain vegane Fleischalternativen",
+      "kategorie": "Lebensmittel",
+      "art": "Geld zurück",
+      "wo": "",
+      "ab": "",
+      "bis": "2027-02-28",
+      "erstattung": "",
+      "hinweis": "nur Aktionspackung",
+      "link": "https://www.dealdoktor.de/user-deals/vorankuendigung-green-mountain-gratis-probieren-ab-01-10/",
+      "gefunden": "2026-12-04",
+      "laeden": [
+        "REWE",
+        "Edeka",
+        "Globus"
+      ],
+      "laeden_info": "laut Aktion alle Supermärkte, Discounter und Drogerien; laut Nutzern dort gesehen"
+    },
+    {
+      "id": "ruegenwalder-muehlen-chunks",
+      "titel": "Rügenwalder Mühle Vegane Mühlen Chunks",
+      "kategorie": "Lebensmittel",
+      "art": "Geld zurück",
+      "wo": "",
+      "ab": "2027-01-04",
+      "bis": "2027-02-28",
+      "erstattung": "bis 3,29 €",
+      "hinweis": "",
+      "link": "https://www.dealdoktor.de/user-deals/ruegenwalder-muehle-vegane-muehlen-chunks-gratis-testen-bis-zu-329-e-cashback/",
+      "gefunden": "2026-12-04",
+      "laeden": [
+        "REWE"
+      ],
+      "laeden_info": "laut Aktion alle Supermärkte, Discounter und Drogerien; laut Nutzern dort gesehen"
+    },
+    {
+      "id": "kraft-kaese",
+      "titel": "Kraft Käse",
+      "kategorie": "Lebensmittel",
+      "art": "Geld zurück",
+      "wo": "",
+      "ab": "",
+      "bis": "",
+      "erstattung": "bis 2,69 €",
+      "hinweis": "",
+      "link": "https://www.mydealz.de/deals/gzg-kraft-kase-gratis-testen-2845209",
+      "gefunden": "2026-12-04",
+      "laeden": [],
+      "laeden_info": "Laden nicht bekannt"
+    },
+    {
+      "id": "huel-rewe",
+      "titel": "Huel Trinkmahlzeit",
+      "kategorie": "Lebensmittel",
+      "art": "Geld zurück",
+      "wo": "",
+      "ab": "",
+      "bis": "",
+      "erstattung": "",
+      "hinweis": "",
+      "link": "https://www.mydealz.de/deals/gzg-nur-bei-rewe-huel-trinkmahlzeit-gratis-testen-2854438",
+      "gefunden": "2026-12-04",
+      "laeden": [
+        "REWE"
+      ],
+      "laeden_info": "laut Aktion"
+    },
+    {
+      "id": "gefro-probierpaket",
+      "titel": "Gefro Probierpaket",
+      "kategorie": "Lebensmittel",
+      "art": "Gratisprobe",
+      "wo": "online bestellen",
+      "ab": "",
+      "bis": "",
+      "erstattung": "",
+      "hinweis": "",
+      "link": "https://www.dealdoktor.de/user-deals/gratis-probierpaket-bei-gefro/",
+      "gefunden": "2026-12-04",
+      "laeden": [],
+      "laeden_info": "online bestellen"
+    },
+    {
+      "id": "rewe-test-ja-eistee",
+      "titel": "ja! Eistee Zitrone 1,5 l",
+      "kategorie": "Produkttest",
+      "art": "Produkttest (Bewerbung)",
+      "wo": "",
+      "ab": "",
+      "bis": "",
+      "erstattung": "",
+      "hinweis": "Bewerbung auf der REWE-Produkttestseite",
+      "link": "https://www.dealdoktor.de/user-deals/neuer-rewe-produkttest-ja-eistee-zitrone/",
+      "gefunden": "2026-12-04",
+      "laeden": [
+        "REWE"
+      ],
+      "laeden_info": "laut Aktion"
+    },
+    {
+      "id": "oral-b-3d-white",
+      "titel": "Oral-B 3D White Clinical Zahnpasta 75 ml",
+      "kategorie": "Drogerie & Haushalt",
+      "art": "Geld zurück",
+      "wo": "",
+      "ab": "",
+      "bis": "2026-12-31",
+      "erstattung": "100 %",
+      "hinweis": "nur Aktionspackung",
+      "link": "https://www.dealdoktor.de/user-deals/oral-b-3d-white-clinical-zahnpasta-75-ml-100-geld-zurueck/",
+      "gefunden": "2026-12-04",
+      "laeden": [
+        "dm",
+        "Rossmann",
+        "REWE",
+        "Kaufland"
+      ],
+      "laeden_info": "üblich im Sortiment"
+    },
+    {
+      "id": "rexona-deocreme",
+      "titel": "Rexona Maximum Protection Deocreme",
+      "kategorie": "Drogerie & Haushalt",
+      "art": "Geld zurück",
+      "wo": "",
+      "ab": "",
+      "bis": "",
+      "erstattung": "",
+      "hinweis": "",
+      "link": "https://www.mydealz.de/deals/gzg-rexona-maximum-protection-deocreme-gratis-testen-kauf-bei-rossmann-muller-budni-2853745",
+      "gefunden": "2026-12-04",
+      "laeden": [
+        "dm",
+        "Rossmann",
+        "Müller"
+      ],
+      "laeden_info": "laut Aktion"
+    },
+    {
+      "id": "zewa",
+      "titel": "Zewa Wisch & Weg",
+      "kategorie": "Drogerie & Haushalt",
+      "art": "Geld zurück",
+      "wo": "",
+      "ab": "",
+      "bis": "2026-12-31",
+      "erstattung": "",
+      "hinweis": "nur Aktionspackung",
+      "link": "https://www.mydealz.de/deals/gzg-zewa-wisch-und-weg-2840660",
+      "gefunden": "2026-12-04",
+      "laeden": [
+        "dm",
+        "Rossmann",
+        "REWE",
+        "Kaufland"
+      ],
+      "laeden_info": "üblich im Sortiment"
+    },
+    {
+      "id": "frosch-spuelmaschinen-gel",
+      "titel": "Frosch Spülmaschinen-Gel All-in-1",
+      "kategorie": "Drogerie & Haushalt",
+      "art": "Geld zurück",
+      "wo": "",
+      "ab": "2026-12-01",
+      "bis": "2026-12-31",
+      "erstattung": "",
+      "hinweis": "",
+      "link": "https://www.dealdoktor.de/user-deals/frosch-spuelmaschinen-gel-all-in-1-gratis-testen-ab-01-12-2026/",
+      "gefunden": "2026-12-04",
+      "laeden": [
+        "dm",
+        "Rossmann",
+        "REWE",
+        "Kaufland"
+      ],
+      "laeden_info": "üblich im Sortiment"
+    },
+    {
+      "id": "air-wick",
+      "titel": "Air Wick",
+      "kategorie": "Drogerie & Haushalt",
+      "art": "Geld zurück",
+      "wo": "",
+      "ab": "",
+      "bis": "",
+      "erstattung": "",
+      "hinweis": "1.000 Teilnahmen pro Tag",
+      "link": "https://www.mydealz.de/deals/gzg-ab-1409-air-wick-gratis-testen-1000-teilnahmen-pro-tag-2832876",
+      "gefunden": "2026-12-04",
+      "laeden": [
+        "dm",
+        "Rossmann",
+        "REWE",
+        "Kaufland"
+      ],
+      "laeden_info": "üblich im Sortiment"
+    },
+    {
+      "id": "rewe-test-ja-schokobrezeln",
+      "titel": "ja! Schokobrezeln",
+      "kategorie": "Produkttest",
+      "art": "Produkttest (Bewerbung)",
+      "wo": "",
+      "ab": "2026-12-11",
+      "bis": "",
+      "erstattung": "",
+      "hinweis": "Bewerbung auf der REWE-Produkttestseite",
+      "link": "https://www.dealdoktor.de/goto/deal/548628/",
+      "gefunden": "2026-12-08",
+      "laeden": [
+        "REWE"
+      ],
+      "laeden_info": "laut Aktion"
+    },
+    {
+      "id": "coca-cola-zero-2027",
+      "titel": "Coca-Cola Zero, light, Fanta/Sprite Zero, mezzo mix zero, Fuze Tea ohne Zucker",
+      "kategorie": "Lebensmittel",
+      "art": "Geld zurück",
+      "wo": "",
+      "ab": "2027-01-01",
+      "bis": "2027-02-14",
+      "erstattung": "voller Preis bei Einzelflasche/-dose, Multipack bis 2 €",
+      "hinweis": "1.500 pro Tag, max. 2× pro Person (verschiedene Sorten)",
+      "link": "https://www.dealdoktor.de/user-deals/coca-cola-zero-promotion-2027-bis-zu-100-cashback-auf-zuckerfreie-getraenke/",
+      "gefunden": "2026-12-08",
+      "laeden": [
+        "Lidl",
+        "REWE",
+        "Aldi",
+        "Kaufland",
+        "Edeka"
+      ],
+      "laeden_info": "üblich im Sortiment"
+    },
+    {
+      "id": "juuz-protein-limo",
+      "titel": "JUUZ Protein Limo",
+      "kategorie": "Lebensmittel",
+      "art": "Geld zurück",
+      "wo": "",
+      "ab": "2026-12-14",
+      "bis": "2027-01-31",
+      "erstattung": "bis 2,50 € pro Dose, bis zu 3 Dosen",
+      "hinweis": "Kassenbon bis 14.2. hochladen, Pfand wird nicht erstattet",
+      "link": "https://www.dealdoktor.de/user-deals/juuz-protein-limo-gratis-testen/",
+      "gefunden": "2026-12-14",
+      "laeden": [
+        "dm",
+        "Kaufland"
+      ],
+      "laeden_info": "laut Nutzern dort gesehen; laut Aktion nur Supermärkte und Drogerien"
+    },
+    {
+      "id": "ovomaltine-crunchy",
+      "titel": "Ovomaltine Crunchy Brotaufstrich",
+      "kategorie": "Lebensmittel",
+      "art": "Geld zurück",
+      "wo": "",
+      "ab": "2027-01-04",
+      "bis": "2027-06-30",
+      "erstattung": "100 %, max. 3,69 €",
+      "hinweis": "170 Einlösungen pro Tag",
+      "link": "https://www.dealdoktor.de/user-deals/vorankuendigung-ab-04-01-ovomaltine-crunchy-brotaufstrich-gratis-testen/",
+      "gefunden": "2026-12-14",
+      "laeden": [
+        "REWE",
+        "Edeka"
+      ],
+      "laeden_info": "laut Nutzern dort gesehen"
+    },
+    {
+      "id": "bens-original-express",
+      "titel": "Ben's Original Express-Reis oder Street Food Noodles",
+      "kategorie": "Lebensmittel",
+      "art": "Geld zurück",
+      "wo": "",
+      "ab": "",
+      "bis": "2027-03-07",
+      "erstattung": "bis 3,99 €",
+      "hinweis": "1× pro Person",
+      "link": "https://www.dealdoktor.de/user-deals/neues-jahr-schneller-genuss-jetzt-bens-original-testen-geld-zurueck-sichern/",
+      "gefunden": "2026-12-20",
+      "laeden": [
+        "REWE",
+        "Lidl",
+        "Kaufland",
+        "Edeka"
+      ],
+      "laeden_info": "üblich im Sortiment; laut Aktion alle Supermärkte"
+    },
+    {
+      "id": "dr-oetker-high-fibre",
+      "titel": "Dr. Oetker High Fibre Drink",
+      "kategorie": "Lebensmittel",
+      "art": "Geld zurück",
+      "wo": "",
+      "ab": "2027-01-01",
+      "bis": "2027-03-14",
+      "erstattung": "100 %",
+      "hinweis": "3.000 pro Woche, 1× pro Person; Bon bis 28.3. hochladen",
+      "link": "https://www.dealdoktor.de/user-deals/gzg-ab-01-01-2027-dr-oetker-high-fibre-drink-gratis-testen-100-cashback/",
+      "gefunden": "2026-12-20",
+      "laeden": [
+        "REWE",
+        "Globus"
+      ],
+      "laeden_info": "laut Nutzern dort gesehen"
+    },
+    {
+      "id": "rewe-test-ja-joghurt-griechisch",
+      "titel": "ja! Joghurt nach griechischer Art",
+      "kategorie": "Produkttest",
+      "art": "Produkttest (Bewerbung)",
+      "wo": "",
+      "ab": "",
+      "bis": "2027-01-03",
+      "erstattung": "",
+      "hinweis": "Bewerbung auf der REWE-Produkttestseite",
+      "link": "https://www.dealdoktor.de/goto/deal/548628/",
+      "gefunden": "2026-12-28",
+      "laeden": [
+        "REWE"
+      ],
+      "laeden_info": "laut Aktion"
+    },
+    {
+      "id": "rewe-test-ja-mini-mozzarella",
+      "titel": "ja! Mini Mozzarella",
+      "kategorie": "Produkttest",
+      "art": "Produkttest (Bewerbung)",
+      "wo": "",
+      "ab": "",
+      "bis": "2027-01-03",
+      "erstattung": "",
+      "hinweis": "Bewerbung auf der REWE-Produkttestseite",
+      "link": "https://www.dealdoktor.de/goto/deal/548628/",
+      "gefunden": "2026-12-28",
+      "laeden": [
+        "REWE"
+      ],
+      "laeden_info": "laut Aktion"
+    },
+    {
+      "id": "be-kind-protein-max",
+      "titel": "Be-Kind Protein Max Riegel",
+      "kategorie": "Lebensmittel",
+      "art": "Geld zurück",
+      "wo": "",
+      "ab": "2027-01-04",
+      "bis": "2027-03-14",
+      "erstattung": "100 % (1 Riegel)",
+      "hinweis": "250 pro Tag",
+      "link": "https://www.dealdoktor.de/user-deals/be-kind-protein-max-250x-taeglich-gratis-testen/",
+      "gefunden": "2026-12-28",
+      "laeden": [
+        "REWE",
+        "Edeka"
+      ],
+      "laeden_info": "laut Nutzern dort gesehen"
+    },
+    {
+      "id": "glow25-ehrmann",
+      "titel": "Glow 25 Coffee Drink (Ehrmann)",
+      "kategorie": "Lebensmittel",
+      "art": "Geld zurück",
+      "wo": "",
+      "ab": "2027-01-04",
+      "bis": "2027-04-30",
+      "erstattung": "100 % (1 Produkt)",
+      "hinweis": "111 pro Tag, ab 8 Uhr",
+      "link": "https://www.dealdoktor.de/user-deals/glow-25-made-by-ehrmann-gratis-testen/",
+      "gefunden": "2026-12-28",
+      "laeden": [
+        "REWE"
+      ],
+      "laeden_info": "laut Nutzern dort gesehen"
+    }
+  ],
+  "meine_laeden": [
     "Lidl",
-    "Kaufland",
-    "Edeka",
-    "Penny"
-   ],
-   "laeden_info": "laut Nutzern dort gesehen, Dose mit goldener Lasche"
-  },
-  {
-   "id": "wagner-pizzeria",
-   "titel": "Wagner Pizzeria Style",
-   "kategorie": "Lebensmittel",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "",
-   "bis": "2027-01-14",
-   "erstattung": "bis 4,95 €",
-   "hinweis": "vegetarische Sorte wählen (z. B. Margherita)",
-   "link": "https://www.dealdoktor.de/user-deals/wagner-pizzeria-style-gratis-testen-1-pizza-gratis-bis-zu-495-e-cashback/",
-   "gefunden": "2026-12-04",
-   "laeden": [
     "REWE",
-    "Edeka"
-   ],
-   "laeden_info": "laut Nutzern dort gesehen"
-  },
-  {
-   "id": "rockstar-mocktails",
-   "titel": "Rockstar Mocktails",
-   "kategorie": "Lebensmittel",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "",
-   "bis": "2027-02-28",
-   "erstattung": "1,19 € je Dose, bis zu 3 Dosen",
-   "hinweis": "",
-   "link": "https://www.dealdoktor.de/user-deals/rockstar-mocktails-aktion-119-e-cashback-fuer-bis-zu-3-dosen-sichern/",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "REWE"
-   ],
-   "laeden_info": "laut Nutzern dort gesehen, Dose mit goldener Lasche"
-  },
-  {
-   "id": "green-mountain-vegan",
-   "titel": "Green Mountain vegane Fleischalternativen",
-   "kategorie": "Lebensmittel",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "",
-   "bis": "2027-02-28",
-   "erstattung": "",
-   "hinweis": "nur Aktionspackung",
-   "link": "https://www.dealdoktor.de/user-deals/vorankuendigung-green-mountain-gratis-probieren-ab-01-10/",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "REWE",
-    "Edeka",
-    "Globus"
-   ],
-   "laeden_info": "laut Aktion alle Supermärkte, Discounter und Drogerien; laut Nutzern dort gesehen"
-  },
-  {
-   "id": "ruegenwalder-muehlen-chunks",
-   "titel": "Rügenwalder Mühle Vegane Mühlen Chunks",
-   "kategorie": "Lebensmittel",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "2027-01-04",
-   "bis": "2027-02-28",
-   "erstattung": "bis 3,29 €",
-   "hinweis": "",
-   "link": "https://www.dealdoktor.de/user-deals/ruegenwalder-muehle-vegane-muehlen-chunks-gratis-testen-bis-zu-329-e-cashback/",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "REWE"
-   ],
-   "laeden_info": "laut Aktion alle Supermärkte, Discounter und Drogerien; laut Nutzern dort gesehen"
-  },
-  {
-   "id": "kraft-kaese",
-   "titel": "Kraft Käse",
-   "kategorie": "Lebensmittel",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "",
-   "bis": "",
-   "erstattung": "bis 2,69 €",
-   "hinweis": "",
-   "link": "https://www.mydealz.de/deals/gzg-kraft-kase-gratis-testen-2845209",
-   "gefunden": "2026-12-04",
-   "laeden": [],
-   "laeden_info": "Laden nicht bekannt"
-  },
-  {
-   "id": "huel-rewe",
-   "titel": "Huel Trinkmahlzeit",
-   "kategorie": "Lebensmittel",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "",
-   "bis": "",
-   "erstattung": "",
-   "hinweis": "",
-   "link": "https://www.mydealz.de/deals/gzg-nur-bei-rewe-huel-trinkmahlzeit-gratis-testen-2854438",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "REWE"
-   ],
-   "laeden_info": "laut Aktion"
-  },
-  {
-   "id": "gefro-probierpaket",
-   "titel": "Gefro Probierpaket",
-   "kategorie": "Lebensmittel",
-   "art": "Gratisprobe",
-   "wo": "online bestellen",
-   "ab": "",
-   "bis": "",
-   "erstattung": "",
-   "hinweis": "",
-   "link": "https://www.dealdoktor.de/user-deals/gratis-probierpaket-bei-gefro/",
-   "gefunden": "2026-12-04",
-   "laeden": [],
-   "laeden_info": "online bestellen"
-  },
-  {
-   "id": "rewe-test-ja-eistee",
-   "titel": "ja! Eistee Zitrone 1,5 l",
-   "kategorie": "Produkttest",
-   "art": "Produkttest (Bewerbung)",
-   "wo": "",
-   "ab": "",
-   "bis": "",
-   "erstattung": "",
-   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
-   "link": "https://www.dealdoktor.de/user-deals/neuer-rewe-produkttest-ja-eistee-zitrone/",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "REWE"
-   ],
-   "laeden_info": "laut Aktion"
-  },
-  {
-   "id": "oral-b-3d-white",
-   "titel": "Oral-B 3D White Clinical Zahnpasta 75 ml",
-   "kategorie": "Drogerie & Haushalt",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-31",
-   "erstattung": "100 %",
-   "hinweis": "nur Aktionspackung",
-   "link": "https://www.dealdoktor.de/user-deals/oral-b-3d-white-clinical-zahnpasta-75-ml-100-geld-zurueck/",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "dm",
-    "Rossmann",
-    "REWE",
-    "Kaufland"
-   ],
-   "laeden_info": "üblich im Sortiment"
-  },
-  {
-   "id": "rexona-deocreme",
-   "titel": "Rexona Maximum Protection Deocreme",
-   "kategorie": "Drogerie & Haushalt",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "",
-   "bis": "",
-   "erstattung": "",
-   "hinweis": "",
-   "link": "https://www.mydealz.de/deals/gzg-rexona-maximum-protection-deocreme-gratis-testen-kauf-bei-rossmann-muller-budni-2853745",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "dm",
-    "Rossmann",
-    "Müller"
-   ],
-   "laeden_info": "laut Aktion"
-  },
-  {
-   "id": "zewa",
-   "titel": "Zewa Wisch & Weg",
-   "kategorie": "Drogerie & Haushalt",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "",
-   "bis": "2026-12-31",
-   "erstattung": "",
-   "hinweis": "nur Aktionspackung",
-   "link": "https://www.mydealz.de/deals/gzg-zewa-wisch-und-weg-2840660",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "dm",
-    "Rossmann",
-    "REWE",
-    "Kaufland"
-   ],
-   "laeden_info": "üblich im Sortiment"
-  },
-  {
-   "id": "frosch-spuelmaschinen-gel",
-   "titel": "Frosch Spülmaschinen-Gel All-in-1",
-   "kategorie": "Drogerie & Haushalt",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "2026-12-01",
-   "bis": "2026-12-31",
-   "erstattung": "",
-   "hinweis": "",
-   "link": "https://www.dealdoktor.de/user-deals/frosch-spuelmaschinen-gel-all-in-1-gratis-testen-ab-01-12-2026/",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "dm",
-    "Rossmann",
-    "REWE",
-    "Kaufland"
-   ],
-   "laeden_info": "üblich im Sortiment"
-  },
-  {
-   "id": "air-wick",
-   "titel": "Air Wick",
-   "kategorie": "Drogerie & Haushalt",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "",
-   "bis": "",
-   "erstattung": "",
-   "hinweis": "1.000 Teilnahmen pro Tag",
-   "link": "https://www.mydealz.de/deals/gzg-ab-1409-air-wick-gratis-testen-1000-teilnahmen-pro-tag-2832876",
-   "gefunden": "2026-12-04",
-   "laeden": [
-    "dm",
-    "Rossmann",
-    "REWE",
-    "Kaufland"
-   ],
-   "laeden_info": "üblich im Sortiment"
-  },
-  {
-   "id": "rewe-test-ja-schokobrezeln",
-   "titel": "ja! Schokobrezeln",
-   "kategorie": "Produkttest",
-   "art": "Produkttest (Bewerbung)",
-   "wo": "",
-   "ab": "2026-12-11",
-   "bis": "",
-   "erstattung": "",
-   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
-   "link": "https://www.dealdoktor.de/goto/deal/548628/",
-   "gefunden": "2026-12-08",
-   "laeden": [
-    "REWE"
-   ],
-   "laeden_info": "laut Aktion"
-  },
-  {
-   "id": "coca-cola-zero-2027",
-   "titel": "Coca-Cola Zero, light, Fanta/Sprite Zero, mezzo mix zero, Fuze Tea ohne Zucker",
-   "kategorie": "Lebensmittel",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "2027-01-01",
-   "bis": "2027-02-14",
-   "erstattung": "voller Preis bei Einzelflasche/-dose, Multipack bis 2 €",
-   "hinweis": "1.500 pro Tag, max. 2× pro Person (verschiedene Sorten)",
-   "link": "https://www.dealdoktor.de/user-deals/coca-cola-zero-promotion-2027-bis-zu-100-cashback-auf-zuckerfreie-getraenke/",
-   "gefunden": "2026-12-08",
-   "laeden": [
-    "Lidl",
-    "REWE",
-    "Aldi",
-    "Kaufland",
-    "Edeka"
-   ],
-   "laeden_info": "üblich im Sortiment"
-  },
-  {
-   "id": "juuz-protein-limo",
-   "titel": "JUUZ Protein Limo",
-   "kategorie": "Lebensmittel",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "2026-12-14",
-   "bis": "2027-01-31",
-   "erstattung": "bis 2,50 € pro Dose, bis zu 3 Dosen",
-   "hinweis": "Kassenbon bis 14.2. hochladen, Pfand wird nicht erstattet",
-   "link": "https://www.dealdoktor.de/user-deals/juuz-protein-limo-gratis-testen/",
-   "gefunden": "2026-12-14",
-   "laeden": [
-    "dm",
-    "Kaufland"
-   ],
-   "laeden_info": "laut Nutzern dort gesehen; laut Aktion nur Supermärkte und Drogerien"
-  },
-  {
-   "id": "ovomaltine-crunchy",
-   "titel": "Ovomaltine Crunchy Brotaufstrich",
-   "kategorie": "Lebensmittel",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "2027-01-04",
-   "bis": "2027-06-30",
-   "erstattung": "100 %, max. 3,69 €",
-   "hinweis": "170 Einlösungen pro Tag",
-   "link": "https://www.dealdoktor.de/user-deals/vorankuendigung-ab-04-01-ovomaltine-crunchy-brotaufstrich-gratis-testen/",
-   "gefunden": "2026-12-14",
-   "laeden": [
-    "REWE",
-    "Edeka"
-   ],
-   "laeden_info": "laut Nutzern dort gesehen"
-  },
-  {
-   "id": "bens-original-express",
-   "titel": "Ben's Original Express-Reis oder Street Food Noodles",
-   "kategorie": "Lebensmittel",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "",
-   "bis": "2027-03-07",
-   "erstattung": "bis 3,99 €",
-   "hinweis": "1× pro Person",
-   "link": "https://www.dealdoktor.de/user-deals/neues-jahr-schneller-genuss-jetzt-bens-original-testen-geld-zurueck-sichern/",
-   "gefunden": "2026-12-20",
-   "laeden": [
-    "REWE",
-    "Lidl",
-    "Kaufland",
-    "Edeka"
-   ],
-   "laeden_info": "üblich im Sortiment; laut Aktion alle Supermärkte"
-  },
-  {
-   "id": "dr-oetker-high-fibre",
-   "titel": "Dr. Oetker High Fibre Drink",
-   "kategorie": "Lebensmittel",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "2027-01-01",
-   "bis": "2027-03-14",
-   "erstattung": "100 %",
-   "hinweis": "3.000 pro Woche, 1× pro Person; Bon bis 28.3. hochladen",
-   "link": "https://www.dealdoktor.de/user-deals/gzg-ab-01-01-2027-dr-oetker-high-fibre-drink-gratis-testen-100-cashback/",
-   "gefunden": "2026-12-20",
-   "laeden": [
-    "REWE",
-    "Globus"
-   ],
-   "laeden_info": "laut Nutzern dort gesehen"
-  },
-  {
-   "id": "rewe-test-ja-joghurt-griechisch",
-   "titel": "ja! Joghurt nach griechischer Art",
-   "kategorie": "Produkttest",
-   "art": "Produkttest (Bewerbung)",
-   "wo": "",
-   "ab": "",
-   "bis": "2027-01-03",
-   "erstattung": "",
-   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
-   "link": "https://www.dealdoktor.de/goto/deal/548628/",
-   "gefunden": "2026-12-28",
-   "laeden": [
-    "REWE"
-   ],
-   "laeden_info": "laut Aktion"
-  },
-  {
-   "id": "rewe-test-ja-mini-mozzarella",
-   "titel": "ja! Mini Mozzarella",
-   "kategorie": "Produkttest",
-   "art": "Produkttest (Bewerbung)",
-   "wo": "",
-   "ab": "",
-   "bis": "2027-01-03",
-   "erstattung": "",
-   "hinweis": "Bewerbung auf der REWE-Produkttestseite",
-   "link": "https://www.dealdoktor.de/goto/deal/548628/",
-   "gefunden": "2026-12-28",
-   "laeden": [
-    "REWE"
-   ],
-   "laeden_info": "laut Aktion"
-  },
-  {
-   "id": "be-kind-protein-max",
-   "titel": "Be-Kind Protein Max Riegel",
-   "kategorie": "Lebensmittel",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "2027-01-04",
-   "bis": "2027-03-14",
-   "erstattung": "100 % (1 Riegel)",
-   "hinweis": "250 pro Tag",
-   "link": "https://www.dealdoktor.de/user-deals/be-kind-protein-max-250x-taeglich-gratis-testen/",
-   "gefunden": "2026-12-28",
-   "laeden": [
-    "REWE",
-    "Edeka"
-   ],
-   "laeden_info": "laut Nutzern dort gesehen"
-  },
-  {
-   "id": "glow25-ehrmann",
-   "titel": "Glow 25 Coffee Drink (Ehrmann)",
-   "kategorie": "Lebensmittel",
-   "art": "Geld zurück",
-   "wo": "",
-   "ab": "2027-01-04",
-   "bis": "2027-04-30",
-   "erstattung": "100 % (1 Produkt)",
-   "hinweis": "111 pro Tag, ab 8 Uhr",
-   "link": "https://www.dealdoktor.de/user-deals/glow-25-made-by-ehrmann-gratis-testen/",
-   "gefunden": "2026-12-28",
-   "laeden": [
-    "REWE"
-   ],
-   "laeden_info": "laut Nutzern dort gesehen"
-  }
- ],
- "meine_laeden": [
-  "Lidl",
-  "REWE",
-  "Aldi"
- ]
+    "Aldi"
+  ]
 }
