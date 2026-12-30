@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-29T07:50:00+01:00",
+  "stand": "2026-12-30T07:50:00+01:00",
   "start": "2026-12-04",
   "quellen": [
     {
@@ -465,6 +465,25 @@
         "REWE"
       ],
       "laeden_info": "laut Nutzern dort gesehen"
+    },
+    {
+      "id": "schwartau-weniger-zucker-2027",
+      "titel": "Schwartau Fruchtaufstrich (Extra Weniger Zucker, Extra Zero, Samt Weniger Zucker)",
+      "kategorie": "Lebensmittel",
+      "art": "Geld zurück",
+      "wo": "schwartau-gratistesten.de",
+      "ab": "2027-01-01",
+      "bis": "2027-02-28",
+      "erstattung": "100 % (1 Glas)",
+      "hinweis": "Alle Sorten; 1.000 Teilnahmen pro Tag, 1× pro Person. Kauf und Bon-Upload im Aktionszeitraum.",
+      "link": "https://www.dealdoktor.de/user-deals/schwartau-gratis-testen-100-cashback-auf-weniger-zucker-zero-samt-2027/",
+      "gefunden": "2026-12-30",
+      "laeden": [
+        "REWE",
+        "Edeka",
+        "Kaufland"
+      ],
+      "laeden_info": "üblich im Sortiment"
     }
   ],
   "meine_laeden": [
