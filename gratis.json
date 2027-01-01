@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-31T07:50:00+01:00",
+  "stand": "2027-01-01T07:50:00+01:00",
   "start": "2026-12-04",
   "quellen": [
     {
@@ -12,45 +12,6 @@
     }
   ],
   "aktionen": [
-    {
-      "id": "trek-protein-oat",
-      "titel": "TREK Protein Oat Bars (3er-Pack)",
-      "kategorie": "Lebensmittel",
-      "art": "Geld zurück",
-      "wo": "",
-      "ab": "",
-      "bis": "2026-12-31",
-      "erstattung": "",
-      "hinweis": "nur Aktionspackung",
-      "link": "https://www.dealdoktor.de/user-deals/geld-zurueck-deal-von-lotus-bakeries-5000-einloesungen/",
-      "gefunden": "2026-12-04",
-      "laeden": [
-        "Edeka",
-        "Marktkauf"
-      ],
-      "laeden_info": "laut Nutzern dort gesehen, oft bei den Nahrungsergänzungsmitteln"
-    },
-    {
-      "id": "rockstar-energy",
-      "titel": "Rockstar Energy",
-      "kategorie": "Lebensmittel",
-      "art": "Geld zurück",
-      "wo": "",
-      "ab": "",
-      "bis": "2026-12-31",
-      "erstattung": "bis zu 2 Dosen",
-      "hinweis": "nur Aktionspackung",
-      "link": "https://www.dealdoktor.de/user-deals/rockstar-geschmacksgarantie-2026-mit-bis-zu-2-energy-drinks-gratis-testen/",
-      "gefunden": "2026-12-04",
-      "laeden": [
-        "REWE",
-        "Lidl",
-        "Kaufland",
-        "Edeka",
-        "Penny"
-      ],
-      "laeden_info": "laut Nutzern dort gesehen, Dose mit goldener Lasche"
-    },
     {
       "id": "wagner-pizzeria",
       "titel": "Wagner Pizzeria Style",
@@ -187,26 +148,6 @@
       "laeden_info": "laut Aktion"
     },
     {
-      "id": "oral-b-3d-white",
-      "titel": "Oral-B 3D White Clinical Zahnpasta 75 ml",
-      "kategorie": "Drogerie & Haushalt",
-      "art": "Geld zurück",
-      "wo": "",
-      "ab": "",
-      "bis": "2026-12-31",
-      "erstattung": "100 %",
-      "hinweis": "nur Aktionspackung",
-      "link": "https://www.dealdoktor.de/user-deals/oral-b-3d-white-clinical-zahnpasta-75-ml-100-geld-zurueck/",
-      "gefunden": "2026-12-04",
-      "laeden": [
-        "dm",
-        "Rossmann",
-        "REWE",
-        "Kaufland"
-      ],
-      "laeden_info": "üblich im Sortiment"
-    },
-    {
       "id": "rexona-deocreme",
       "titel": "Rexona Maximum Protection Deocreme",
       "kategorie": "Drogerie & Haushalt",
@@ -224,46 +165,6 @@
         "Müller"
       ],
       "laeden_info": "laut Aktion"
-    },
-    {
-      "id": "zewa",
-      "titel": "Zewa Wisch & Weg",
-      "kategorie": "Drogerie & Haushalt",
-      "art": "Geld zurück",
-      "wo": "",
-      "ab": "",
-      "bis": "2026-12-31",
-      "erstattung": "",
-      "hinweis": "nur Aktionspackung",
-      "link": "https://www.mydealz.de/deals/gzg-zewa-wisch-und-weg-2840660",
-      "gefunden": "2026-12-04",
-      "laeden": [
-        "dm",
-        "Rossmann",
-        "REWE",
-        "Kaufland"
-      ],
-      "laeden_info": "üblich im Sortiment"
-    },
-    {
-      "id": "frosch-spuelmaschinen-gel",
-      "titel": "Frosch Spülmaschinen-Gel All-in-1",
-      "kategorie": "Drogerie & Haushalt",
-      "art": "Geld zurück",
-      "wo": "",
-      "ab": "2026-12-01",
-      "bis": "2026-12-31",
-      "erstattung": "",
-      "hinweis": "",
-      "link": "https://www.dealdoktor.de/user-deals/frosch-spuelmaschinen-gel-all-in-1-gratis-testen-ab-01-12-2026/",
-      "gefunden": "2026-12-04",
-      "laeden": [
-        "dm",
-        "Rossmann",
-        "REWE",
-        "Kaufland"
-      ],
-      "laeden_info": "üblich im Sortiment"
     },
     {
       "id": "air-wick",
